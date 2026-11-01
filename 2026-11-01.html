@@ -1,0 +1,682 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Week of Nov 1, 2026 -- Weekly Meal Plan</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>  :root{--bg:#F1F0EC;--head:#6C7653;--acc:#C28511;--text:#1a1a1a;--card:#ffffff}  *{box-sizing:border-box}  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}  .wrap{max-width:980px;margin:0 auto;padding:12px 12px 56px}  .sticky{position:sticky;top:0;z-index:20;background:var(--head);box-shadow:0 2px 6px rgba(0,0,0,.12)}  .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;padding:8px 12px}  .title{margin:0;font-size:16px;color:#fff;font-weight:800}  .meta{font-size:12px;color:#fff;opacity:.9}  .btns{display:flex;gap:8px}  button{cursor:pointer}  .btn{background:var(--acc);color:#fff;border:none;border-radius:999px;padding:10px 14px;font-weight:700;min-height:44px}  .btn:focus-visible,.acc:focus-visible{outline:3px solid #fff;outline-offset:2px}  .pill{display:inline-block;background:rgba(194,133,17,.15);color:var(--acc);padding:4px 8px;border-radius:999px;font-size:12px;font-weight:800}  section.card{background:var(--card);border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.05);margin:12px 0;border-left:4px solid var(--acc)}  h2{margin:0} h3{margin:0}  .acc{background:none;border:none;display:flex;align-items:center;justify-content:space-between;width:100%;padding:14px;min-height:44px;font:inherit;color:inherit;-webkit-appearance:none;appearance:none;text-align:left}  .acc .label{color:var(--head);font-weight:900;display:flex;align-items:center}  .chev{transition:transform .2s ease;color:var(--head);font-weight:900}  .acc[aria-expanded="true"] .chev{transform:rotate(90deg)}  .panel{padding:0 14px 14px}  ul{margin:8px 0 0 18px} li{margin:4px 0}  .sub{margin:6px 0 8px;color:#333}  .group{margin-top:8px} .group h3{margin:10px 0 4px;font-size:14px;color:var(--head)}  a{color:var(--acc);text-decoration:none}  @media (max-width:420px){.wrap{max-width:100%;padding:12px}}</style></head>
+<body><div class='wrap'>
+<header class="sticky"><div class="bar">
+  <div><div class="title">Rooted Wellness Weekly Meals Plan -- Rachel Stephens Wellness</div>
+  <div class="meta">Week of Nov 1, 2026 &bull; Focus: Protein Prioritization</div></div>
+  <div class="btns"><button id="resetBtn" class="btn">Reset</button>
+  <button id="dlBtn" class="btn">Download</button></div>
+</div></header>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-intro" aria-expanded="true" aria-controls="panel-intro">
+    <span class="label">Intro / Nutrition Focus</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-intro" class="panel">
+    <p class="sub">Week start (ISO): 2026-11-01</p>
+    <p class="sub"><strong>Focus:</strong> <span class="pill">Protein Prioritization</span></p>
+    <p>This week's meals are built around Protein Prioritization. Each plate is designed to be whole-food, home-cook-friendly, and easy to prepare in 40 minutes or less.</p>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-breakfasts" aria-expanded="false" aria-controls="panel-sec-breakfasts">
+    <span class="label">Breakfasts</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-breakfasts" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-1" aria-expanded="false" aria-controls="panel-1">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Chicken Apple Sausage and Kale Egg Skillet"
+               data-ings='[&quot;6 oz chicken apple sausage, sliced&quot;, &quot;4 eggs&quot;, &quot;2 cups chopped lacinato kale&quot;, &quot;1/2 yellow onion, diced&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1/4 tsp red pepper flakes&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Chicken Apple Sausage and Kale Egg Skillet" style="margin-right:6px">Chicken Apple Sausage and Kale Egg Skillet
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-1" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>6 oz chicken apple sausage, sliced</li><li>4 eggs</li><li>2 cups chopped lacinato kale</li><li>1/2 yellow onion, diced</li><li>1 Tbsp olive oil</li><li>1/4 tsp red pepper flakes</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the olive oil in a skillet over medium heat and brown the sausage and onion, about 6 minutes.</li><li>Add the kale and red pepper flakes and cook until wilted, about 3 minutes.</li><li>Make 4 wells in the mixture and crack an egg into each.</li><li>Cover and cook until the whites are set, 4 to 5 minutes.</li><li>Season with salt and pepper and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-2" aria-expanded="false" aria-controls="panel-2">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Pumpkin Cottage Cheese Protein Pancakes"
+               data-ings='[&quot;1 cup cottage cheese&quot;, &quot;1/2 cup pumpkin puree&quot;, &quot;3 eggs&quot;, &quot;1 cup rolled oats&quot;, &quot;1 tsp pumpkin pie spice&quot;, &quot;1 tsp baking powder&quot;, &quot;1 Tbsp butter or ghee&quot;, &quot;1/2 cup plain Greek yogurt, to serve&quot;, &quot;1 Tbsp pure maple syrup&quot;]'
+               aria-label="Select Pumpkin Cottage Cheese Protein Pancakes" style="margin-right:6px">Pumpkin Cottage Cheese Protein Pancakes
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-2" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup cottage cheese</li><li>1/2 cup pumpkin puree</li><li>3 eggs</li><li>1 cup rolled oats</li><li>1 tsp pumpkin pie spice</li><li>1 tsp baking powder</li><li>1 Tbsp butter or ghee</li><li>1/2 cup plain Greek yogurt, to serve</li><li>1 Tbsp pure maple syrup</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Blend the cottage cheese, pumpkin, eggs, oats, spice, and baking powder until smooth.</li><li>Let the batter rest 5 minutes to thicken.</li><li>Melt the butter in a skillet over medium heat and pour in 1/4 cup batter per pancake.</li><li>Cook 2 to 3 minutes per side until golden.</li><li>Top with Greek yogurt and a drizzle of maple syrup.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-3" aria-expanded="false" aria-controls="panel-3">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Smoked Salmon and Chive Egg Bites"
+               data-ings='[&quot;6 eggs&quot;, &quot;1/2 cup cottage cheese&quot;, &quot;4 oz smoked salmon, chopped&quot;, &quot;2 Tbsp chopped chives&quot;, &quot;1 tsp olive oil&quot;, &quot;Black pepper to taste&quot;]'
+               aria-label="Select Smoked Salmon and Chive Egg Bites" style="margin-right:6px">Smoked Salmon and Chive Egg Bites
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-3" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>6 eggs</li><li>1/2 cup cottage cheese</li><li>4 oz smoked salmon, chopped</li><li>2 Tbsp chopped chives</li><li>1 tsp olive oil</li><li>Black pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 350°F and oil a 6-cup muffin tin.</li><li>Blend the eggs and cottage cheese until smooth, then season with pepper.</li><li>Divide the salmon and chives among the cups and pour the egg mixture over the top.</li><li>Bake 20 to 22 minutes until just set.</li><li>Cool 5 minutes before lifting out. Refrigerate extras up to 4 days.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-4" aria-expanded="false" aria-controls="panel-4">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Spiced Pear Greek Yogurt Bowl with Pumpkin Seeds"
+               data-ings='[&quot;1 1/2 cups plain Greek yogurt&quot;, &quot;2 ripe pears, diced&quot;, &quot;1 tsp butter&quot;, &quot;1/2 tsp cinnamon&quot;, &quot;1/4 tsp ground ginger&quot;, &quot;1/4 cup pumpkin seeds&quot;, &quot;2 Tbsp hemp hearts&quot;]'
+               aria-label="Select Spiced Pear Greek Yogurt Bowl with Pumpkin Seeds" style="margin-right:6px">Spiced Pear Greek Yogurt Bowl with Pumpkin Seeds
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-4" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 cups plain Greek yogurt</li><li>2 ripe pears, diced</li><li>1 tsp butter</li><li>1/2 tsp cinnamon</li><li>1/4 tsp ground ginger</li><li>1/4 cup pumpkin seeds</li><li>2 Tbsp hemp hearts</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Melt the butter in a small skillet over medium heat.</li><li>Add the pears, cinnamon, and ginger and cook until soft, about 5 minutes.</li><li>Divide the yogurt between 2 bowls.</li><li>Spoon the warm pears on top.</li><li>Finish with pumpkin seeds and hemp hearts.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-5" aria-expanded="false" aria-controls="panel-5">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Ground Beef and Egg Breakfast Tacos with Salsa Verde"
+               data-ings='[&quot;8 oz grass-fed ground beef&quot;, &quot;4 eggs&quot;, &quot;4 corn tortillas&quot;, &quot;1/2 tsp cumin&quot;, &quot;1/2 tsp smoked paprika&quot;, &quot;1/2 cup salsa verde&quot;, &quot;1/2 avocado, sliced&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Ground Beef and Egg Breakfast Tacos with Salsa Verde" style="margin-right:6px">Ground Beef and Egg Breakfast Tacos with Salsa Verde
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-5" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>8 oz grass-fed ground beef</li><li>4 eggs</li><li>4 corn tortillas</li><li>1/2 tsp cumin</li><li>1/2 tsp smoked paprika</li><li>1/2 cup salsa verde</li><li>1/2 avocado, sliced</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Brown the beef in a skillet with the cumin, paprika, salt, and pepper, about 6 minutes.</li><li>Push the beef to one side, crack in the eggs, and scramble until just set.</li><li>Stir the eggs and beef together.</li><li>Warm the tortillas in a dry pan.</li><li>Fill the tortillas and top with salsa verde and avocado.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-6" aria-expanded="false" aria-controls="panel-6">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cinnamon Egg White Oatmeal with Cranberries and Almonds"
+               data-ings='[&quot;1 cup rolled oats&quot;, &quot;1 3/4 cups whole milk or unsweetened almond milk&quot;, &quot;3/4 cup liquid egg whites&quot;, &quot;1 tsp cinnamon&quot;, &quot;1/4 cup fresh or frozen cranberries&quot;, &quot;1 Tbsp pure maple syrup&quot;, &quot;1/4 cup sliced almonds&quot;]'
+               aria-label="Select Cinnamon Egg White Oatmeal with Cranberries and Almonds" style="margin-right:6px">Cinnamon Egg White Oatmeal with Cranberries and Almonds
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-6" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup rolled oats</li><li>1 3/4 cups whole milk or unsweetened almond milk</li><li>3/4 cup liquid egg whites</li><li>1 tsp cinnamon</li><li>1/4 cup fresh or frozen cranberries</li><li>1 Tbsp pure maple syrup</li><li>1/4 cup sliced almonds</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Simmer the oats, milk, cinnamon, and cranberries over medium heat for 5 minutes, stirring often.</li><li>Lower the heat and slowly pour in the egg whites while stirring constantly.</li><li>Cook 2 to 3 minutes until thick and fluffy.</li><li>Stir in the maple syrup.</li><li>Top with sliced almonds.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-7" aria-expanded="false" aria-controls="panel-7">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Tofu and Black Bean Breakfast Scramble"
+               data-ings='[&quot;14 oz extra-firm tofu, drained&quot;, &quot;1 cup cooked black beans&quot;, &quot;1 red bell pepper, diced&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;2 Tbsp nutritional yeast&quot;, &quot;1/2 tsp turmeric&quot;, &quot;1/2 tsp cumin&quot;, &quot;1/2 cup salsa&quot;, &quot;Salt to taste&quot;]'
+               aria-label="Select Tofu and Black Bean Breakfast Scramble" style="margin-right:6px">Tofu and Black Bean Breakfast Scramble
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-7" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>14 oz extra-firm tofu, drained</li><li>1 cup cooked black beans</li><li>1 red bell pepper, diced</li><li>1 Tbsp avocado oil</li><li>2 Tbsp nutritional yeast</li><li>1/2 tsp turmeric</li><li>1/2 tsp cumin</li><li>1/2 cup salsa</li><li>Salt to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the avocado oil in a skillet and cook the bell pepper for 4 minutes.</li><li>Crumble in the tofu and add the turmeric, cumin, and salt.</li><li>Cook 5 minutes, stirring, until the tofu starts to brown.</li><li>Stir in the black beans and nutritional yeast and heat through.</li><li>Serve topped with salsa.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-lunches" aria-expanded="false" aria-controls="panel-sec-lunches">
+    <span class="label">Lunches</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-lunches" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-8" aria-expanded="false" aria-controls="panel-8">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Turkey Cranberry Walnut Salad Lettuce Wraps"
+               data-ings='[&quot;12 oz cooked turkey breast, chopped&quot;, &quot;1/2 cup plain Greek yogurt&quot;, &quot;1 Tbsp Dijon mustard&quot;, &quot;2 stalks celery, diced&quot;, &quot;1/4 cup dried unsweetened cranberries&quot;, &quot;1/4 cup chopped walnuts&quot;, &quot;8 butter lettuce leaves&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Turkey Cranberry Walnut Salad Lettuce Wraps" style="margin-right:6px">Turkey Cranberry Walnut Salad Lettuce Wraps
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-8" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>12 oz cooked turkey breast, chopped</li><li>1/2 cup plain Greek yogurt</li><li>1 Tbsp Dijon mustard</li><li>2 stalks celery, diced</li><li>1/4 cup dried unsweetened cranberries</li><li>1/4 cup chopped walnuts</li><li>8 butter lettuce leaves</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Stir together the yogurt, Dijon, salt, and pepper.</li><li>Fold in the turkey, celery, cranberries, and walnuts.</li><li>Chill if time allows.</li><li>Spoon into the lettuce leaves and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-9" aria-expanded="false" aria-controls="panel-9">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Salmon Nicoise Salad with Jammy Eggs"
+               data-ings='[&quot;2 cans (5 oz each) wild salmon, drained&quot;, &quot;4 eggs&quot;, &quot;8 oz green beans, trimmed&quot;, &quot;8 oz baby potatoes, halved&quot;, &quot;4 cups mixed greens&quot;, &quot;1/4 cup Kalamata olives&quot;, &quot;3 Tbsp olive oil&quot;, &quot;1 Tbsp red wine vinegar&quot;, &quot;1 tsp Dijon mustard&quot;]'
+               aria-label="Select Salmon Nicoise Salad with Jammy Eggs" style="margin-right:6px">Salmon Nicoise Salad with Jammy Eggs
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-9" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cans (5 oz each) wild salmon, drained</li><li>4 eggs</li><li>8 oz green beans, trimmed</li><li>8 oz baby potatoes, halved</li><li>4 cups mixed greens</li><li>1/4 cup Kalamata olives</li><li>3 Tbsp olive oil</li><li>1 Tbsp red wine vinegar</li><li>1 tsp Dijon mustard</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Boil the potatoes 10 minutes, add the green beans, and cook 3 minutes more. Drain.</li><li>Boil the eggs for 7 minutes, cool in ice water, peel, and halve.</li><li>Whisk the olive oil, vinegar, and Dijon.</li><li>Arrange the greens, potatoes, beans, salmon, eggs, and olives on plates.</li><li>Drizzle with the dressing.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-10" aria-expanded="false" aria-controls="panel-10">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Chicken and White Bean Chili Verde"
+               data-ings='[&quot;1 lb boneless skinless chicken breast, cut into 1-inch pieces&quot;, &quot;1 can (15 oz) great northern beans, rinsed&quot;, &quot;1 1/2 cups salsa verde&quot;, &quot;2 cups chicken bone broth&quot;, &quot;1 yellow onion, diced&quot;, &quot;2 cloves garlic, minced&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;1 tsp cumin&quot;, &quot;1/4 cup chopped cilantro&quot;, &quot;1 lime, cut into wedges&quot;]'
+               aria-label="Select Chicken and White Bean Chili Verde" style="margin-right:6px">Chicken and White Bean Chili Verde
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-10" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb boneless skinless chicken breast, cut into 1-inch pieces</li><li>1 can (15 oz) great northern beans, rinsed</li><li>1 1/2 cups salsa verde</li><li>2 cups chicken bone broth</li><li>1 yellow onion, diced</li><li>2 cloves garlic, minced</li><li>1 Tbsp avocado oil</li><li>1 tsp cumin</li><li>1/4 cup chopped cilantro</li><li>1 lime, cut into wedges</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Saute the onion in the avocado oil for 4 minutes, then add the garlic and cumin for 1 minute.</li><li>Add the chicken and cook until lightly browned, about 5 minutes.</li><li>Stir in the salsa verde, broth, and beans.</li><li>Simmer 15 minutes until the chicken is cooked through.</li><li>Top with cilantro and a squeeze of lime.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-11" aria-expanded="false" aria-controls="panel-11">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Flank Steak and Pear Arugula Salad with Blue Cheese"
+               data-ings='[&quot;1 lb flank steak&quot;, &quot;6 cups arugula&quot;, &quot;1 ripe pear, thinly sliced&quot;, &quot;1/4 cup crumbled blue cheese&quot;, &quot;1/4 cup toasted pecans&quot;, &quot;3 Tbsp olive oil&quot;, &quot;1 Tbsp balsamic vinegar&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Flank Steak and Pear Arugula Salad with Blue Cheese" style="margin-right:6px">Flank Steak and Pear Arugula Salad with Blue Cheese
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-11" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb flank steak</li><li>6 cups arugula</li><li>1 ripe pear, thinly sliced</li><li>1/4 cup crumbled blue cheese</li><li>1/4 cup toasted pecans</li><li>3 Tbsp olive oil</li><li>1 Tbsp balsamic vinegar</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Season the steak with salt and pepper and sear in a hot skillet, 4 to 5 minutes per side.</li><li>Rest 5 minutes, then slice thinly against the grain.</li><li>Whisk the olive oil and balsamic.</li><li>Toss the arugula with the dressing and divide among plates.</li><li>Top with the steak, pear, blue cheese, and pecans.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-12" aria-expanded="false" aria-controls="panel-12">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Shrimp and Lentil Salad with Avocado and Lemon"
+               data-ings='[&quot;1 lb large shrimp, peeled and deveined&quot;, &quot;2 cups cooked green lentils&quot;, &quot;1 avocado, diced&quot;, &quot;1 cup diced cucumber&quot;, &quot;1/4 cup chopped parsley&quot;, &quot;3 Tbsp olive oil&quot;, &quot;2 Tbsp lemon juice&quot;, &quot;1 tsp smoked paprika&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Shrimp and Lentil Salad with Avocado and Lemon" style="margin-right:6px">Shrimp and Lentil Salad with Avocado and Lemon
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-12" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb large shrimp, peeled and deveined</li><li>2 cups cooked green lentils</li><li>1 avocado, diced</li><li>1 cup diced cucumber</li><li>1/4 cup chopped parsley</li><li>3 Tbsp olive oil</li><li>2 Tbsp lemon juice</li><li>1 tsp smoked paprika</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Toss the shrimp with the paprika, salt, and 1 Tbsp olive oil.</li><li>Sear in a hot skillet, about 2 minutes per side, until pink.</li><li>Whisk the remaining olive oil with the lemon juice.</li><li>Toss the lentils, cucumber, and parsley with the dressing.</li><li>Top with the shrimp and avocado.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-13" aria-expanded="false" aria-controls="panel-13">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Thai Turkey Larb Lettuce Cups with Brown Rice"
+               data-ings='[&quot;1 lb ground turkey&quot;, &quot;1 cup cooked brown rice&quot;, &quot;2 Tbsp lime juice&quot;, &quot;1 Tbsp fish sauce&quot;, &quot;1 Tbsp coconut aminos&quot;, &quot;2 shallots, thinly sliced&quot;, &quot;1/4 cup chopped mint&quot;, &quot;1/4 cup chopped cilantro&quot;, &quot;8 romaine or butter lettuce leaves&quot;, &quot;1 tsp avocado oil&quot;]'
+               aria-label="Select Thai Turkey Larb Lettuce Cups with Brown Rice" style="margin-right:6px">Thai Turkey Larb Lettuce Cups with Brown Rice
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-13" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb ground turkey</li><li>1 cup cooked brown rice</li><li>2 Tbsp lime juice</li><li>1 Tbsp fish sauce</li><li>1 Tbsp coconut aminos</li><li>2 shallots, thinly sliced</li><li>1/4 cup chopped mint</li><li>1/4 cup chopped cilantro</li><li>8 romaine or butter lettuce leaves</li><li>1 tsp avocado oil</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Brown the turkey in the avocado oil over medium-high heat, about 7 minutes.</li><li>Remove from the heat and stir in the lime juice, fish sauce, and coconut aminos.</li><li>Fold in the shallots, mint, and cilantro.</li><li>Spoon rice into the lettuce leaves and top with the turkey.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-14" aria-expanded="false" aria-controls="panel-14">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Ginger Chicken Egg Drop Soup with Spinach"
+               data-ings='[&quot;6 cups chicken bone broth&quot;, &quot;2 cups shredded cooked chicken&quot;, &quot;3 eggs, beaten&quot;, &quot;3 cups baby spinach&quot;, &quot;1 Tbsp grated fresh ginger&quot;, &quot;2 cloves garlic, minced&quot;, &quot;2 Tbsp coconut aminos&quot;, &quot;2 green onions, sliced&quot;, &quot;1 tsp toasted sesame oil&quot;]'
+               aria-label="Select Ginger Chicken Egg Drop Soup with Spinach" style="margin-right:6px">Ginger Chicken Egg Drop Soup with Spinach
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-14" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>6 cups chicken bone broth</li><li>2 cups shredded cooked chicken</li><li>3 eggs, beaten</li><li>3 cups baby spinach</li><li>1 Tbsp grated fresh ginger</li><li>2 cloves garlic, minced</li><li>2 Tbsp coconut aminos</li><li>2 green onions, sliced</li><li>1 tsp toasted sesame oil</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Simmer the broth with the ginger, garlic, and coconut aminos for 10 minutes.</li><li>Add the chicken and heat through.</li><li>Stir the broth in a slow circle and drizzle in the eggs so they form ribbons.</li><li>Add the spinach and cook 1 minute until wilted.</li><li>Finish with green onions and sesame oil.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-dinners" aria-expanded="false" aria-controls="panel-sec-dinners">
+    <span class="label">Dinners</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-dinners" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-15" aria-expanded="false" aria-controls="panel-15">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Sage Turkey Cutlets with Mashed Cauliflower and Green Beans"
+               data-ings='[&quot;1 1/2 lb turkey breast cutlets&quot;, &quot;1 Tbsp chopped fresh sage&quot;, &quot;1 large head cauliflower, cut into florets&quot;, &quot;12 oz green beans, trimmed&quot;, &quot;2 Tbsp butter&quot;, &quot;1/4 cup grated Parmesan&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1/2 cup chicken bone broth&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Sage Turkey Cutlets with Mashed Cauliflower and Green Beans" style="margin-right:6px">Sage Turkey Cutlets with Mashed Cauliflower and Green Beans
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-15" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 lb turkey breast cutlets</li><li>1 Tbsp chopped fresh sage</li><li>1 large head cauliflower, cut into florets</li><li>12 oz green beans, trimmed</li><li>2 Tbsp butter</li><li>1/4 cup grated Parmesan</li><li>1 Tbsp olive oil</li><li>1/2 cup chicken bone broth</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Steam the cauliflower until very tender, about 12 minutes, then mash with the butter and Parmesan.</li><li>Season the cutlets with sage, salt, and pepper.</li><li>Sear in the olive oil, 3 to 4 minutes per side, then remove to a plate.</li><li>Add the broth to the pan and simmer the green beans, covered, for 5 minutes.</li><li>Serve the cutlets over the mash with the green beans and pan juices.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-16" aria-expanded="false" aria-controls="panel-16">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cast Iron Sirloin with Mushroom Pan Sauce and Roasted Carrots"
+               data-ings='[&quot;1 1/2 lb top sirloin steak&quot;, &quot;1 lb carrots, cut into sticks&quot;, &quot;8 oz cremini mushrooms, sliced&quot;, &quot;2 cloves garlic, minced&quot;, &quot;1/2 cup beef bone broth&quot;, &quot;2 Tbsp butter&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 tsp chopped fresh thyme&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Cast Iron Sirloin with Mushroom Pan Sauce and Roasted Carrots" style="margin-right:6px">Cast Iron Sirloin with Mushroom Pan Sauce and Roasted Carrots
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-16" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 lb top sirloin steak</li><li>1 lb carrots, cut into sticks</li><li>8 oz cremini mushrooms, sliced</li><li>2 cloves garlic, minced</li><li>1/2 cup beef bone broth</li><li>2 Tbsp butter</li><li>1 Tbsp olive oil</li><li>1 tsp chopped fresh thyme</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 425°F. Toss the carrots with olive oil and salt and roast 25 minutes.</li><li>Season the steak and sear in a hot cast iron pan, 4 to 5 minutes per side. Rest on a plate.</li><li>Melt the butter in the same pan and cook the mushrooms until golden, about 5 minutes.</li><li>Add the garlic and thyme for 30 seconds, then pour in the broth and reduce by half.</li><li>Slice the steak and serve with the sauce and carrots.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-17" aria-expanded="false" aria-controls="panel-17">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Maple Dijon Salmon with Roasted Acorn Squash and Kale"
+               data-ings='[&quot;4 salmon fillets (6 oz each)&quot;, &quot;1 acorn squash, seeded and cut into 1/2-inch slices&quot;, &quot;1 bunch lacinato kale, stemmed and torn&quot;, &quot;2 Tbsp Dijon mustard&quot;, &quot;1 Tbsp pure maple syrup&quot;, &quot;2 Tbsp olive oil&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Maple Dijon Salmon with Roasted Acorn Squash and Kale" style="margin-right:6px">Maple Dijon Salmon with Roasted Acorn Squash and Kale
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-17" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 salmon fillets (6 oz each)</li><li>1 acorn squash, seeded and cut into 1/2-inch slices</li><li>1 bunch lacinato kale, stemmed and torn</li><li>2 Tbsp Dijon mustard</li><li>1 Tbsp pure maple syrup</li><li>2 Tbsp olive oil</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 425°F. Toss the squash with 1 Tbsp olive oil and salt on a sheet pan and roast 15 minutes.</li><li>Whisk the Dijon and maple syrup.</li><li>Add the salmon to the pan and brush with the glaze.</li><li>Toss the kale with the remaining olive oil and scatter around the salmon.</li><li>Roast 12 minutes until the salmon flakes easily.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-18" aria-expanded="false" aria-controls="panel-18">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Chicken Paprikash with Greek Yogurt and Egg Noodles"
+               data-ings='[&quot;1 1/2 lb boneless skinless chicken thighs, cut into chunks&quot;, &quot;8 oz egg noodles&quot;, &quot;1 yellow onion, diced&quot;, &quot;1 red bell pepper, sliced&quot;, &quot;1 1/2 Tbsp sweet paprika&quot;, &quot;1 cup chicken bone broth&quot;, &quot;3/4 cup plain whole-milk Greek yogurt&quot;, &quot;1 Tbsp olive oil&quot;, &quot;2 Tbsp chopped parsley&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Chicken Paprikash with Greek Yogurt and Egg Noodles" style="margin-right:6px">Chicken Paprikash with Greek Yogurt and Egg Noodles
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-18" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 lb boneless skinless chicken thighs, cut into chunks</li><li>8 oz egg noodles</li><li>1 yellow onion, diced</li><li>1 red bell pepper, sliced</li><li>1 1/2 Tbsp sweet paprika</li><li>1 cup chicken bone broth</li><li>3/4 cup plain whole-milk Greek yogurt</li><li>1 Tbsp olive oil</li><li>2 Tbsp chopped parsley</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Brown the seasoned chicken in the olive oil for 6 minutes, then add the onion and pepper for 4 minutes.</li><li>Stir in the paprika for 30 seconds, then add the broth.</li><li>Simmer 15 minutes until the chicken is tender.</li><li>Cook the noodles according to the package.</li><li>Off the heat, stir in the yogurt. Serve over noodles with parsley.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-19" aria-expanded="false" aria-controls="panel-19">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Stuffed Poblanos with Ground Beef and Black Beans"
+               data-ings='[&quot;4 large poblano peppers, halved and seeded&quot;, &quot;1 lb grass-fed ground beef&quot;, &quot;1 cup cooked black beans&quot;, &quot;1 cup diced tomatoes&quot;, &quot;1 tsp cumin&quot;, &quot;1 tsp chili powder&quot;, &quot;1 cup shredded Monterey Jack&quot;, &quot;1/2 cup plain Greek yogurt&quot;, &quot;Salt to taste&quot;]'
+               aria-label="Select Stuffed Poblanos with Ground Beef and Black Beans" style="margin-right:6px">Stuffed Poblanos with Ground Beef and Black Beans
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-19" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 large poblano peppers, halved and seeded</li><li>1 lb grass-fed ground beef</li><li>1 cup cooked black beans</li><li>1 cup diced tomatoes</li><li>1 tsp cumin</li><li>1 tsp chili powder</li><li>1 cup shredded Monterey Jack</li><li>1/2 cup plain Greek yogurt</li><li>Salt to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 400°F. Place the poblanos cut side up on a sheet pan and roast 10 minutes.</li><li>Brown the beef with the cumin, chili powder, and salt, about 7 minutes.</li><li>Stir in the beans and tomatoes and simmer 3 minutes.</li><li>Fill the peppers, top with cheese, and bake 12 minutes.</li><li>Serve with a spoonful of Greek yogurt.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-20" aria-expanded="false" aria-controls="panel-20">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cod Piccata with White Beans and Wilted Spinach"
+               data-ings='[&quot;4 cod fillets (6 oz each)&quot;, &quot;1 can (15 oz) cannellini beans, rinsed&quot;, &quot;6 cups baby spinach&quot;, &quot;2 Tbsp capers&quot;, &quot;2 Tbsp lemon juice&quot;, &quot;1/2 cup chicken bone broth&quot;, &quot;2 Tbsp butter&quot;, &quot;1 Tbsp olive oil&quot;, &quot;2 cloves garlic, minced&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Cod Piccata with White Beans and Wilted Spinach" style="margin-right:6px">Cod Piccata with White Beans and Wilted Spinach
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-20" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 cod fillets (6 oz each)</li><li>1 can (15 oz) cannellini beans, rinsed</li><li>6 cups baby spinach</li><li>2 Tbsp capers</li><li>2 Tbsp lemon juice</li><li>1/2 cup chicken bone broth</li><li>2 Tbsp butter</li><li>1 Tbsp olive oil</li><li>2 cloves garlic, minced</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Season the cod and sear in the olive oil, 3 to 4 minutes per side. Remove to a plate.</li><li>Melt the butter in the same pan and cook the garlic for 30 seconds.</li><li>Add the broth, lemon juice, capers, and beans and simmer 3 minutes.</li><li>Fold in the spinach until wilted.</li><li>Spoon the beans onto plates and top with the cod.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-21" aria-expanded="false" aria-controls="panel-21">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Turkey Bolognese over Red Lentil Pasta"
+               data-ings='[&quot;1 lb ground turkey&quot;, &quot;8 oz red lentil pasta&quot;, &quot;1 jar (24 oz) marinara sauce&quot;, &quot;1 yellow onion, finely diced&quot;, &quot;1 carrot, finely diced&quot;, &quot;2 cloves garlic, minced&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 tsp dried oregano&quot;, &quot;1/4 cup grated Parmesan&quot;]'
+               aria-label="Select Turkey Bolognese over Red Lentil Pasta" style="margin-right:6px">Turkey Bolognese over Red Lentil Pasta
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-21" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb ground turkey</li><li>8 oz red lentil pasta</li><li>1 jar (24 oz) marinara sauce</li><li>1 yellow onion, finely diced</li><li>1 carrot, finely diced</li><li>2 cloves garlic, minced</li><li>1 Tbsp olive oil</li><li>1 tsp dried oregano</li><li>1/4 cup grated Parmesan</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Saute the onion and carrot in the olive oil for 5 minutes, then add the garlic.</li><li>Add the turkey and oregano and brown, about 7 minutes.</li><li>Pour in the marinara and simmer 15 minutes.</li><li>Cook the pasta according to the package and drain.</li><li>Toss with the sauce and top with Parmesan.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-snacks" aria-expanded="false" aria-controls="panel-sec-snacks">
+    <span class="label">Snacks</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-snacks" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-22" aria-expanded="false" aria-controls="panel-22">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Pumpkin Spice Cottage Cheese Mousse"
+               data-ings='[&quot;1 cup cottage cheese&quot;, &quot;1/4 cup pumpkin puree&quot;, &quot;1 tsp pure maple syrup&quot;, &quot;1/2 tsp pumpkin pie spice&quot;, &quot;2 Tbsp chopped pecans&quot;]'
+               aria-label="Select Pumpkin Spice Cottage Cheese Mousse" style="margin-right:6px">Pumpkin Spice Cottage Cheese Mousse
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-22" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup cottage cheese</li><li>1/4 cup pumpkin puree</li><li>1 tsp pure maple syrup</li><li>1/2 tsp pumpkin pie spice</li><li>2 Tbsp chopped pecans</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Blend the cottage cheese, pumpkin, maple syrup, and spice until silky.</li><li>Spoon into 2 small jars.</li><li>Chill 10 minutes if time allows.</li><li>Top with pecans.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-23" aria-expanded="false" aria-controls="panel-23">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Smoked Turkey, Apple, and Cheddar Stacks"
+               data-ings='[&quot;6 oz sliced smoked turkey&quot;, &quot;1 crisp apple, cut into thin rounds&quot;, &quot;3 oz sharp cheddar, sliced&quot;, &quot;1 tsp whole grain mustard&quot;]'
+               aria-label="Select Smoked Turkey, Apple, and Cheddar Stacks" style="margin-right:6px">Smoked Turkey, Apple, and Cheddar Stacks
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-23" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>6 oz sliced smoked turkey</li><li>1 crisp apple, cut into thin rounds</li><li>3 oz sharp cheddar, sliced</li><li>1 tsp whole grain mustard</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Lay out the apple rounds.</li><li>Add a small smear of mustard to each.</li><li>Top with a slice of cheddar and a folded piece of turkey.</li><li>Eat right away or pack in a container for later.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-24" aria-expanded="false" aria-controls="panel-24">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Chili Lime Roasted Chickpeas"
+               data-ings='[&quot;2 cans (15 oz each) chickpeas, rinsed and dried&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;1 tsp chili powder&quot;, &quot;1/2 tsp sea salt&quot;, &quot;1 tsp lime zest&quot;]'
+               aria-label="Select Chili Lime Roasted Chickpeas" style="margin-right:6px">Chili Lime Roasted Chickpeas
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-24" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cans (15 oz each) chickpeas, rinsed and dried</li><li>1 Tbsp avocado oil</li><li>1 tsp chili powder</li><li>1/2 tsp sea salt</li><li>1 tsp lime zest</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 400°F.</li><li>Toss the chickpeas with the oil, chili powder, and salt on a sheet pan.</li><li>Roast 30 minutes, shaking the pan halfway, until crisp.</li><li>Toss with the lime zest and cool. Store uncovered so they stay crunchy.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-25" aria-expanded="false" aria-controls="panel-25">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Smoked Salmon Pate on Cucumber Rounds"
+               data-ings='[&quot;4 oz smoked salmon&quot;, &quot;1/2 cup plain Greek yogurt&quot;, &quot;1 Tbsp lemon juice&quot;, &quot;1 Tbsp chopped fresh dill&quot;, &quot;1 English cucumber, sliced into rounds&quot;]'
+               aria-label="Select Smoked Salmon Pate on Cucumber Rounds" style="margin-right:6px">Smoked Salmon Pate on Cucumber Rounds
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-25" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 oz smoked salmon</li><li>1/2 cup plain Greek yogurt</li><li>1 Tbsp lemon juice</li><li>1 Tbsp chopped fresh dill</li><li>1 English cucumber, sliced into rounds</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Pulse the salmon, yogurt, lemon juice, and dill in a food processor until spreadable.</li><li>Chill 10 minutes if time allows.</li><li>Spoon onto the cucumber rounds and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-26" aria-expanded="false" aria-controls="panel-26">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cocoa Almond Protein Bites"
+               data-ings='[&quot;1 cup almond butter&quot;, &quot;1/2 cup chocolate protein powder&quot;, &quot;1/2 cup rolled oats&quot;, &quot;2 Tbsp raw honey&quot;, &quot;2 Tbsp chia seeds&quot;, &quot;1 Tbsp unsweetened cocoa powder&quot;]'
+               aria-label="Select Cocoa Almond Protein Bites" style="margin-right:6px">Cocoa Almond Protein Bites
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-26" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup almond butter</li><li>1/2 cup chocolate protein powder</li><li>1/2 cup rolled oats</li><li>2 Tbsp raw honey</li><li>2 Tbsp chia seeds</li><li>1 Tbsp unsweetened cocoa powder</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Stir the almond butter and honey together in a bowl.</li><li>Add the protein powder, oats, chia, and cocoa and mix until a dough forms.</li><li>Roll into 16 balls.</li><li>Chill 20 minutes. Keep refrigerated up to 1 week.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-27" aria-expanded="false" aria-controls="panel-27">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Spicy Sesame Edamame"
+               data-ings='[&quot;2 cups frozen edamame in the pod&quot;, &quot;1 tsp toasted sesame oil&quot;, &quot;1/4 tsp red pepper flakes&quot;, &quot;1/2 tsp flaky sea salt&quot;, &quot;1 tsp sesame seeds&quot;]'
+               aria-label="Select Spicy Sesame Edamame" style="margin-right:6px">Spicy Sesame Edamame
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-27" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups frozen edamame in the pod</li><li>1 tsp toasted sesame oil</li><li>1/4 tsp red pepper flakes</li><li>1/2 tsp flaky sea salt</li><li>1 tsp sesame seeds</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Steam the edamame until hot, about 5 minutes.</li><li>Drain and toss with the sesame oil and red pepper flakes.</li><li>Finish with the sea salt and sesame seeds.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-28" aria-expanded="false" aria-controls="panel-28">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Ginger Turmeric Bone Broth Mug"
+               data-ings='[&quot;2 cups beef or chicken bone broth&quot;, &quot;1 tsp grated fresh ginger&quot;, &quot;1/4 tsp ground turmeric&quot;, &quot;1 pinch black pepper&quot;, &quot;1 tsp lemon juice&quot;]'
+               aria-label="Select Ginger Turmeric Bone Broth Mug" style="margin-right:6px">Ginger Turmeric Bone Broth Mug
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-28" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups beef or chicken bone broth</li><li>1 tsp grated fresh ginger</li><li>1/4 tsp ground turmeric</li><li>1 pinch black pepper</li><li>1 tsp lemon juice</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Warm the broth, ginger, turmeric, and pepper in a small pot for 5 minutes.</li><li>Strain if you prefer it smooth.</li><li>Stir in the lemon juice and sip warm.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-shopping" aria-expanded="false" aria-controls="panel-shopping">
+    <span class="label">Weekly Shopping List</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-shopping" class="panel" hidden>
+    <div class="group"><h3>Selected Meals -- Shopping List</h3>
+      <div class="shopping-dynamic"><p class="sub">Select meals to build your grocery list.</p></div>
+    </div>
+    <hr style="border:none;border-top:1px solid rgba(0,0,0,.08);margin:12px 0;">
+  </div>
+</section>
+<script>
+// ---- Accordion --------------------------------------------------------------
+document.querySelectorAll('.acc').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    var panelId  = btn.getAttribute('aria-controls');
+    var panel    = document.getElementById(panelId);
+    btn.setAttribute('aria-expanded', String(!expanded));
+    if (panel) { panel.hidden = expanded; }
+  });
+});
+
+// ---- Helpers ----------------------------------------------------------------
+function escText(str) {
+  var d = document.createElement('div');
+  d.textContent = str;
+  return d.innerHTML;
+}
+
+// Build shopping list using DOM methods to avoid XSS from untrusted data
+function buildShoppingList(selectedItems) {
+  var container = document.querySelector('.shopping-dynamic');
+  if (!container) return;
+
+  // Clear existing content safely
+  while (container.firstChild) {
+    container.removeChild(container.firstChild);
+  }
+
+  if (selectedItems.length === 0) {
+    var p = document.createElement('p');
+    p.className = 'sub';
+    p.textContent = 'Select meals to build your grocery list.';
+    container.appendChild(p);
+    return;
+  }
+
+  selectedItems.forEach(function(item) {
+    var group = document.createElement('div');
+    group.className = 'group';
+
+    var heading = document.createElement('h3');
+    heading.textContent = item.name;
+    group.appendChild(heading);
+
+    var ul = document.createElement('ul');
+    item.ingredients.forEach(function(ing) {
+      var li = document.createElement('li');
+      li.textContent = ing;
+      ul.appendChild(li);
+    });
+    group.appendChild(ul);
+    container.appendChild(group);
+  });
+}
+
+// ---- Shopping list update ---------------------------------------------------
+function updateShoppingList() {
+  var checked = document.querySelectorAll('.meal-check:checked');
+  var selectedItems = [];
+  checked.forEach(function(cb) {
+    var name = cb.dataset.name || '';
+    var ings = [];
+    try {
+      var raw = cb.dataset.ings || '[]';
+      ings = JSON.parse(raw);
+    } catch(e) { ings = []; }
+    selectedItems.push({ name: name, ingredients: ings });
+  });
+  buildShoppingList(selectedItems);
+}
+
+document.querySelectorAll('.meal-check').forEach(function(cb) {
+  cb.addEventListener('change', updateShoppingList);
+});
+
+// ---- Reset ------------------------------------------------------------------
+document.getElementById('resetBtn').addEventListener('click', function() {
+  if (!confirm('Clear all selections?')) return;
+  document.querySelectorAll('.meal-check').forEach(function(cb) { cb.checked = false; });
+  updateShoppingList();
+});
+
+// ---- Download ---------------------------------------------------------------
+document.getElementById('dlBtn').addEventListener('click', function() {
+  var blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'meal-plan.html';
+  a.click();
+});
+</script>
+</div></body></html>
