@@ -1,0 +1,682 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Week of Nov 15, 2026 -- Weekly Meal Plan</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>  :root{--bg:#F1F0EC;--head:#6C7653;--acc:#C28511;--text:#1a1a1a;--card:#ffffff}  *{box-sizing:border-box}  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}  .wrap{max-width:980px;margin:0 auto;padding:12px 12px 56px}  .sticky{position:sticky;top:0;z-index:20;background:var(--head);box-shadow:0 2px 6px rgba(0,0,0,.12)}  .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;padding:8px 12px}  .title{margin:0;font-size:16px;color:#fff;font-weight:800}  .meta{font-size:12px;color:#fff;opacity:.9}  .btns{display:flex;gap:8px}  button{cursor:pointer}  .btn{background:var(--acc);color:#fff;border:none;border-radius:999px;padding:10px 14px;font-weight:700;min-height:44px}  .btn:focus-visible,.acc:focus-visible{outline:3px solid #fff;outline-offset:2px}  .pill{display:inline-block;background:rgba(194,133,17,.15);color:var(--acc);padding:4px 8px;border-radius:999px;font-size:12px;font-weight:800}  section.card{background:var(--card);border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.05);margin:12px 0;border-left:4px solid var(--acc)}  h2{margin:0} h3{margin:0}  .acc{background:none;border:none;display:flex;align-items:center;justify-content:space-between;width:100%;padding:14px;min-height:44px;font:inherit;color:inherit;-webkit-appearance:none;appearance:none;text-align:left}  .acc .label{color:var(--head);font-weight:900;display:flex;align-items:center}  .chev{transition:transform .2s ease;color:var(--head);font-weight:900}  .acc[aria-expanded="true"] .chev{transform:rotate(90deg)}  .panel{padding:0 14px 14px}  ul{margin:8px 0 0 18px} li{margin:4px 0}  .sub{margin:6px 0 8px;color:#333}  .group{margin-top:8px} .group h3{margin:10px 0 4px;font-size:14px;color:var(--head)}  a{color:var(--acc);text-decoration:none}  @media (max-width:420px){.wrap{max-width:100%;padding:12px}}</style></head>
+<body><div class='wrap'>
+<header class="sticky"><div class="bar">
+  <div><div class="title">Rooted Wellness Weekly Meals Plan -- Rachel Stephens Wellness</div>
+  <div class="meta">Week of Nov 15, 2026 &bull; Focus: Gut Health &amp; Fiber</div></div>
+  <div class="btns"><button id="resetBtn" class="btn">Reset</button>
+  <button id="dlBtn" class="btn">Download</button></div>
+</div></header>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-intro" aria-expanded="true" aria-controls="panel-intro">
+    <span class="label">Intro / Nutrition Focus</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-intro" class="panel">
+    <p class="sub">Week start (ISO): 2026-11-15</p>
+    <p class="sub"><strong>Focus:</strong> <span class="pill">Gut Health &amp; Fiber</span></p>
+    <p>This week's meals are built around Gut Health &amp; Fiber. Each plate is designed to be whole-food, home-cook-friendly, and easy to prepare in 40 minutes or less.</p>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-breakfasts" aria-expanded="false" aria-controls="panel-sec-breakfasts">
+    <span class="label">Breakfasts</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-breakfasts" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-1" aria-expanded="false" aria-controls="panel-1">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Pumpkin Kefir Overnight Oats with Ground Flax"
+               data-ings='[&quot;1 cup rolled oats&quot;, &quot;1 cup plain kefir&quot;, &quot;1/2 cup pumpkin puree&quot;, &quot;2 Tbsp ground flaxseed&quot;, &quot;1 Tbsp chia seeds&quot;, &quot;1 tsp pumpkin pie spice&quot;, &quot;1 Tbsp pure maple syrup&quot;, &quot;2 Tbsp chopped pecans&quot;]'
+               aria-label="Select Pumpkin Kefir Overnight Oats with Ground Flax" style="margin-right:6px">Pumpkin Kefir Overnight Oats with Ground Flax
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-1" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup rolled oats</li><li>1 cup plain kefir</li><li>1/2 cup pumpkin puree</li><li>2 Tbsp ground flaxseed</li><li>1 Tbsp chia seeds</li><li>1 tsp pumpkin pie spice</li><li>1 Tbsp pure maple syrup</li><li>2 Tbsp chopped pecans</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Stir the oats, kefir, pumpkin, flax, chia, spice, and maple syrup in a bowl.</li><li>Divide into 2 jars and refrigerate overnight.</li><li>Stir in a splash more kefir if it is too thick.</li><li>Top with pecans before eating.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-2" aria-expanded="false" aria-controls="panel-2">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Spinach and Leek Frittata with Goat Cheese"
+               data-ings='[&quot;8 eggs&quot;, &quot;1 large leek, white and light green parts, thinly sliced and rinsed&quot;, &quot;3 cups baby spinach&quot;, &quot;2 oz goat cheese, crumbled&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 tsp chopped fresh thyme&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Spinach and Leek Frittata with Goat Cheese" style="margin-right:6px">Spinach and Leek Frittata with Goat Cheese
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-2" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>8 eggs</li><li>1 large leek, white and light green parts, thinly sliced and rinsed</li><li>3 cups baby spinach</li><li>2 oz goat cheese, crumbled</li><li>1 Tbsp olive oil</li><li>1 tsp chopped fresh thyme</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 375°F.</li><li>Cook the leek in the olive oil in an oven-safe skillet until soft, about 6 minutes.</li><li>Add the spinach and thyme and stir until wilted.</li><li>Whisk the eggs with salt and pepper, pour into the skillet, and dot with goat cheese.</li><li>Bake 15 to 18 minutes until set.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-3" aria-expanded="false" aria-controls="panel-3">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Apple Pie Buckwheat Porridge with Walnuts"
+               data-ings='[&quot;3/4 cup buckwheat groats, rinsed&quot;, &quot;1 1/2 cups water&quot;, &quot;1/2 cup whole milk or unsweetened almond milk&quot;, &quot;1 apple, diced&quot;, &quot;1 tsp cinnamon&quot;, &quot;1/4 tsp ground ginger&quot;, &quot;1 Tbsp ground flaxseed&quot;, &quot;1/4 cup chopped walnuts&quot;, &quot;1/2 cup plain Greek yogurt&quot;]'
+               aria-label="Select Apple Pie Buckwheat Porridge with Walnuts" style="margin-right:6px">Apple Pie Buckwheat Porridge with Walnuts
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-3" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>3/4 cup buckwheat groats, rinsed</li><li>1 1/2 cups water</li><li>1/2 cup whole milk or unsweetened almond milk</li><li>1 apple, diced</li><li>1 tsp cinnamon</li><li>1/4 tsp ground ginger</li><li>1 Tbsp ground flaxseed</li><li>1/4 cup chopped walnuts</li><li>1/2 cup plain Greek yogurt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Simmer the buckwheat, water, apple, cinnamon, and ginger, covered, for 12 minutes.</li><li>Stir in the milk and cook 3 more minutes until creamy.</li><li>Stir in the flax.</li><li>Serve topped with walnuts and a spoonful of yogurt.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-4" aria-expanded="false" aria-controls="panel-4">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Pear Ginger Kefir Smoothie with Oats"
+               data-ings='[&quot;1 1/2 cups plain kefir&quot;, &quot;1 ripe pear, cored and chopped&quot;, &quot;1/4 cup rolled oats&quot;, &quot;1 tsp grated fresh ginger&quot;, &quot;1 Tbsp almond butter&quot;, &quot;1 cup baby spinach&quot;, &quot;1/2 cup ice&quot;]'
+               aria-label="Select Pear Ginger Kefir Smoothie with Oats" style="margin-right:6px">Pear Ginger Kefir Smoothie with Oats
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-4" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 cups plain kefir</li><li>1 ripe pear, cored and chopped</li><li>1/4 cup rolled oats</li><li>1 tsp grated fresh ginger</li><li>1 Tbsp almond butter</li><li>1 cup baby spinach</li><li>1/2 cup ice</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Add everything to a blender.</li><li>Blend until smooth, about 1 minute.</li><li>Pour into 2 glasses and drink right away.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-5" aria-expanded="false" aria-controls="panel-5">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Black Bean and Egg Breakfast Tostadas with Pickled Onions"
+               data-ings='[&quot;4 corn tostadas&quot;, &quot;1 can (15 oz) black beans, rinsed&quot;, &quot;4 eggs&quot;, &quot;1/2 avocado, sliced&quot;, &quot;1/4 cup crumbled cotija&quot;, &quot;1/2 red onion, thinly sliced&quot;, &quot;1/2 cup apple cider vinegar&quot;, &quot;1 tsp honey&quot;, &quot;1/2 tsp cumin&quot;, &quot;1 tsp olive oil&quot;]'
+               aria-label="Select Black Bean and Egg Breakfast Tostadas with Pickled Onions" style="margin-right:6px">Black Bean and Egg Breakfast Tostadas with Pickled Onions
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-5" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 corn tostadas</li><li>1 can (15 oz) black beans, rinsed</li><li>4 eggs</li><li>1/2 avocado, sliced</li><li>1/4 cup crumbled cotija</li><li>1/2 red onion, thinly sliced</li><li>1/2 cup apple cider vinegar</li><li>1 tsp honey</li><li>1/2 tsp cumin</li><li>1 tsp olive oil</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Pour the vinegar, honey, and a pinch of salt over the onion and let sit while you cook.</li><li>Warm the beans with the cumin and mash roughly.</li><li>Fry the eggs in the olive oil.</li><li>Spread the beans on the tostadas and top with an egg, avocado, cotija, and pickled onions.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-6" aria-expanded="false" aria-controls="panel-6">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cranberry Orange Oat Bran Muffins"
+               data-ings='[&quot;1 cup oat bran&quot;, &quot;1 cup whole wheat pastry flour&quot;, &quot;2 Tbsp ground flaxseed&quot;, &quot;1 tsp baking powder&quot;, &quot;1/2 tsp baking soda&quot;, &quot;1 cup plain Greek yogurt&quot;, &quot;2 eggs&quot;, &quot;1/3 cup pure maple syrup&quot;, &quot;1/4 cup melted coconut oil&quot;, &quot;1 Tbsp orange zest&quot;, &quot;1 cup fresh or frozen cranberries&quot;]'
+               aria-label="Select Cranberry Orange Oat Bran Muffins" style="margin-right:6px">Cranberry Orange Oat Bran Muffins
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-6" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup oat bran</li><li>1 cup whole wheat pastry flour</li><li>2 Tbsp ground flaxseed</li><li>1 tsp baking powder</li><li>1/2 tsp baking soda</li><li>1 cup plain Greek yogurt</li><li>2 eggs</li><li>1/3 cup pure maple syrup</li><li>1/4 cup melted coconut oil</li><li>1 Tbsp orange zest</li><li>1 cup fresh or frozen cranberries</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 375°F and line a 12-cup muffin tin.</li><li>Whisk the oat bran, flour, flax, baking powder, baking soda, and a pinch of salt.</li><li>In another bowl whisk the yogurt, eggs, maple syrup, coconut oil, and zest.</li><li>Fold the wet into the dry, then fold in the cranberries.</li><li>Fill the cups and bake 20 to 22 minutes.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-7" aria-expanded="false" aria-controls="panel-7">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Savory Miso Oatmeal with Spinach and Soft Egg"
+               data-ings='[&quot;1 cup rolled oats&quot;, &quot;2 cups water&quot;, &quot;1 Tbsp white miso&quot;, &quot;2 cups baby spinach&quot;, &quot;2 eggs&quot;, &quot;1 green onion, sliced&quot;, &quot;1 tsp toasted sesame oil&quot;, &quot;1 tsp sesame seeds&quot;]'
+               aria-label="Select Savory Miso Oatmeal with Spinach and Soft Egg" style="margin-right:6px">Savory Miso Oatmeal with Spinach and Soft Egg
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-7" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup rolled oats</li><li>2 cups water</li><li>1 Tbsp white miso</li><li>2 cups baby spinach</li><li>2 eggs</li><li>1 green onion, sliced</li><li>1 tsp toasted sesame oil</li><li>1 tsp sesame seeds</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Simmer the oats in the water for 5 minutes.</li><li>Boil the eggs for 6 1/2 minutes, then cool in ice water and peel.</li><li>Take the oats off the heat and stir in the miso and spinach until wilted.</li><li>Top with the halved eggs, green onion, sesame oil, and sesame seeds.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-lunches" aria-expanded="false" aria-controls="panel-sec-lunches">
+    <span class="label">Lunches</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-lunches" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-8" aria-expanded="false" aria-controls="panel-8">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Lentil, Roasted Carrot, and Arugula Salad with Goat Cheese"
+               data-ings='[&quot;1 lb carrots, cut into coins&quot;, &quot;2 cups cooked green lentils&quot;, &quot;5 cups arugula&quot;, &quot;2 oz goat cheese, crumbled&quot;, &quot;1/4 cup toasted pumpkin seeds&quot;, &quot;3 Tbsp olive oil&quot;, &quot;1 Tbsp apple cider vinegar&quot;, &quot;1 tsp Dijon mustard&quot;, &quot;1 tsp cumin&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Lentil, Roasted Carrot, and Arugula Salad with Goat Cheese" style="margin-right:6px">Lentil, Roasted Carrot, and Arugula Salad with Goat Cheese
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-8" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb carrots, cut into coins</li><li>2 cups cooked green lentils</li><li>5 cups arugula</li><li>2 oz goat cheese, crumbled</li><li>1/4 cup toasted pumpkin seeds</li><li>3 Tbsp olive oil</li><li>1 Tbsp apple cider vinegar</li><li>1 tsp Dijon mustard</li><li>1 tsp cumin</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 425°F. Toss the carrots with 1 Tbsp oil, cumin, and salt and roast 20 minutes.</li><li>Whisk the remaining oil with the vinegar and Dijon.</li><li>Toss the lentils and warm carrots with half the dressing.</li><li>Spoon over the arugula and finish with goat cheese, pumpkin seeds, and the rest of the dressing.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-9" aria-expanded="false" aria-controls="panel-9">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Moroccan Chickpea and Sweet Potato Stew"
+               data-ings='[&quot;1 large sweet potato, peeled and cubed&quot;, &quot;1 can (15 oz) chickpeas, rinsed&quot;, &quot;1 can (14 oz) diced tomatoes&quot;, &quot;4 cups vegetable or chicken bone broth&quot;, &quot;1 yellow onion, diced&quot;, &quot;2 cloves garlic, minced&quot;, &quot;2 tsp ras el hanout&quot;, &quot;3 cups chopped kale&quot;, &quot;1 Tbsp olive oil&quot;, &quot;2 Tbsp lemon juice&quot;]'
+               aria-label="Select Moroccan Chickpea and Sweet Potato Stew" style="margin-right:6px">Moroccan Chickpea and Sweet Potato Stew
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-9" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 large sweet potato, peeled and cubed</li><li>1 can (15 oz) chickpeas, rinsed</li><li>1 can (14 oz) diced tomatoes</li><li>4 cups vegetable or chicken bone broth</li><li>1 yellow onion, diced</li><li>2 cloves garlic, minced</li><li>2 tsp ras el hanout</li><li>3 cups chopped kale</li><li>1 Tbsp olive oil</li><li>2 Tbsp lemon juice</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Saute the onion in the olive oil for 4 minutes, then add the garlic and ras el hanout for 1 minute.</li><li>Add the sweet potato, chickpeas, tomatoes, and broth.</li><li>Simmer 20 minutes until the sweet potato is tender.</li><li>Stir in the kale for the last 3 minutes.</li><li>Finish with lemon juice.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-10" aria-expanded="false" aria-controls="panel-10">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Kimchi Brown Rice Bowls with Edamame and Fried Egg"
+               data-ings='[&quot;2 cups cooked brown rice&quot;, &quot;1 cup kimchi, chopped, plus 2 Tbsp juice&quot;, &quot;1 cup shelled edamame&quot;, &quot;4 eggs&quot;, &quot;1 cup shredded carrots&quot;, &quot;2 green onions, sliced&quot;, &quot;1 Tbsp coconut aminos&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;1 tsp toasted sesame oil&quot;]'
+               aria-label="Select Kimchi Brown Rice Bowls with Edamame and Fried Egg" style="margin-right:6px">Kimchi Brown Rice Bowls with Edamame and Fried Egg
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-10" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups cooked brown rice</li><li>1 cup kimchi, chopped, plus 2 Tbsp juice</li><li>1 cup shelled edamame</li><li>4 eggs</li><li>1 cup shredded carrots</li><li>2 green onions, sliced</li><li>1 Tbsp coconut aminos</li><li>1 Tbsp avocado oil</li><li>1 tsp toasted sesame oil</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Warm the rice and edamame in the avocado oil over medium-high heat for 4 minutes.</li><li>Stir in the coconut aminos and kimchi juice and take off the heat.</li><li>Fry the eggs in the same pan.</li><li>Divide the rice into bowls and top with kimchi, carrots, eggs, and green onions.</li><li>Drizzle with sesame oil. Adding the kimchi off the heat keeps its live cultures intact.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-11" aria-expanded="false" aria-controls="panel-11">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Mediterranean Barley Salad with Artichokes and Feta"
+               data-ings='[&quot;1 cup pearled barley&quot;, &quot;1 jar (12 oz) marinated artichoke hearts, drained and chopped&quot;, &quot;1 cup cherry tomatoes, halved&quot;, &quot;1 cucumber, diced&quot;, &quot;1/2 cup crumbled feta&quot;, &quot;1/4 cup chopped parsley&quot;, &quot;1/4 cup Kalamata olives, halved&quot;, &quot;3 Tbsp olive oil&quot;, &quot;2 Tbsp red wine vinegar&quot;, &quot;1 tsp dried oregano&quot;]'
+               aria-label="Select Mediterranean Barley Salad with Artichokes and Feta" style="margin-right:6px">Mediterranean Barley Salad with Artichokes and Feta
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-11" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup pearled barley</li><li>1 jar (12 oz) marinated artichoke hearts, drained and chopped</li><li>1 cup cherry tomatoes, halved</li><li>1 cucumber, diced</li><li>1/2 cup crumbled feta</li><li>1/4 cup chopped parsley</li><li>1/4 cup Kalamata olives, halved</li><li>3 Tbsp olive oil</li><li>2 Tbsp red wine vinegar</li><li>1 tsp dried oregano</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Cook the barley in salted water for 25 to 30 minutes until tender, then drain and rinse to cool.</li><li>Whisk the olive oil, vinegar, and oregano.</li><li>Toss the barley with the artichokes, tomatoes, cucumber, olives, and parsley.</li><li>Add the dressing and feta. Keeps 4 days refrigerated.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-12" aria-expanded="false" aria-controls="panel-12">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Roasted Butternut and Red Lentil Soup with Ginger"
+               data-ings='[&quot;4 cups cubed butternut squash (buy pre-cut)&quot;, &quot;3/4 cup red lentils, rinsed&quot;, &quot;5 cups vegetable or chicken bone broth&quot;, &quot;1 yellow onion, diced&quot;, &quot;1 Tbsp grated fresh ginger&quot;, &quot;2 cloves garlic, minced&quot;, &quot;1 tsp ground coriander&quot;, &quot;1/2 cup canned coconut milk&quot;, &quot;1 Tbsp olive oil&quot;, &quot;2 Tbsp pumpkin seeds&quot;]'
+               aria-label="Select Roasted Butternut and Red Lentil Soup with Ginger" style="margin-right:6px">Roasted Butternut and Red Lentil Soup with Ginger
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-12" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 cups cubed butternut squash (buy pre-cut)</li><li>3/4 cup red lentils, rinsed</li><li>5 cups vegetable or chicken bone broth</li><li>1 yellow onion, diced</li><li>1 Tbsp grated fresh ginger</li><li>2 cloves garlic, minced</li><li>1 tsp ground coriander</li><li>1/2 cup canned coconut milk</li><li>1 Tbsp olive oil</li><li>2 Tbsp pumpkin seeds</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Saute the onion in the olive oil for 4 minutes, then add the ginger, garlic, and coriander for 1 minute.</li><li>Add the squash, lentils, and broth.</li><li>Simmer 20 minutes until the squash is soft.</li><li>Blend until smooth and stir in the coconut milk.</li><li>Top with pumpkin seeds.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-13" aria-expanded="false" aria-controls="panel-13">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Chicken and Apple Fennel Slaw Whole Wheat Wraps"
+               data-ings='[&quot;12 oz cooked chicken breast, shredded&quot;, &quot;1 fennel bulb, thinly sliced&quot;, &quot;1 apple, cut into matchsticks&quot;, &quot;2 cups shredded red cabbage&quot;, &quot;1/3 cup plain Greek yogurt&quot;, &quot;1 Tbsp apple cider vinegar&quot;, &quot;1 tsp Dijon mustard&quot;, &quot;4 large whole wheat tortillas&quot;]'
+               aria-label="Select Chicken and Apple Fennel Slaw Whole Wheat Wraps" style="margin-right:6px">Chicken and Apple Fennel Slaw Whole Wheat Wraps
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-13" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>12 oz cooked chicken breast, shredded</li><li>1 fennel bulb, thinly sliced</li><li>1 apple, cut into matchsticks</li><li>2 cups shredded red cabbage</li><li>1/3 cup plain Greek yogurt</li><li>1 Tbsp apple cider vinegar</li><li>1 tsp Dijon mustard</li><li>4 large whole wheat tortillas</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Whisk the yogurt, vinegar, Dijon, and a pinch of salt.</li><li>Toss the fennel, apple, and cabbage with the dressing.</li><li>Fold in the chicken.</li><li>Divide among the tortillas and roll up tightly.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-14" aria-expanded="false" aria-controls="panel-14">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Roasted Eggplant and Hummus Quinoa Bowls with Pickled Onions"
+               data-ings='[&quot;1 large eggplant, cubed&quot;, &quot;1 red bell pepper, chopped&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 tsp smoked paprika&quot;, &quot;2 cups cooked quinoa&quot;, &quot;3/4 cup hummus&quot;, &quot;1 can (15 oz) chickpeas, rinsed&quot;, &quot;1/2 red onion, thinly sliced&quot;, &quot;1/2 cup red wine vinegar&quot;, &quot;2 Tbsp chopped parsley&quot;]'
+               aria-label="Select Roasted Eggplant and Hummus Quinoa Bowls with Pickled Onions" style="margin-right:6px">Roasted Eggplant and Hummus Quinoa Bowls with Pickled Onions
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-14" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 large eggplant, cubed</li><li>1 red bell pepper, chopped</li><li>2 Tbsp olive oil</li><li>1 tsp smoked paprika</li><li>2 cups cooked quinoa</li><li>3/4 cup hummus</li><li>1 can (15 oz) chickpeas, rinsed</li><li>1/2 red onion, thinly sliced</li><li>1/2 cup red wine vinegar</li><li>2 Tbsp chopped parsley</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 425°F. Toss the eggplant, pepper, and chickpeas with the oil, paprika, and salt and roast 25 minutes.</li><li>Cover the onion with the vinegar and a pinch of salt while the vegetables roast.</li><li>Spread hummus in the bottom of each bowl.</li><li>Top with quinoa, the roasted vegetables, pickled onions, and parsley.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-dinners" aria-expanded="false" aria-controls="panel-sec-dinners">
+    <span class="label">Dinners</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-dinners" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-15" aria-expanded="false" aria-controls="panel-15">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Chicken and Leek Braise with White Beans and Thyme"
+               data-ings='[&quot;1 1/2 lb boneless skinless chicken thighs&quot;, &quot;2 leeks, white and light green parts, sliced and rinsed&quot;, &quot;1 can (15 oz) cannellini beans, rinsed&quot;, &quot;3 cloves garlic, sliced&quot;, &quot;1 cup chicken bone broth&quot;, &quot;1 Tbsp Dijon mustard&quot;, &quot;1 tsp chopped fresh thyme&quot;, &quot;1 Tbsp olive oil&quot;, &quot;3 cups baby spinach&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Chicken and Leek Braise with White Beans and Thyme" style="margin-right:6px">Chicken and Leek Braise with White Beans and Thyme
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-15" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 lb boneless skinless chicken thighs</li><li>2 leeks, white and light green parts, sliced and rinsed</li><li>1 can (15 oz) cannellini beans, rinsed</li><li>3 cloves garlic, sliced</li><li>1 cup chicken bone broth</li><li>1 Tbsp Dijon mustard</li><li>1 tsp chopped fresh thyme</li><li>1 Tbsp olive oil</li><li>3 cups baby spinach</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Season the chicken and brown in the olive oil, 4 minutes per side. Remove to a plate.</li><li>Cook the leeks and garlic in the same pan for 5 minutes.</li><li>Stir in the broth, Dijon, thyme, and beans and return the chicken.</li><li>Cover and simmer 15 minutes until the chicken is cooked through.</li><li>Stir in the spinach until wilted.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-16" aria-expanded="false" aria-controls="panel-16">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Salmon with Roasted Fennel, Red Onion, and Farro"
+               data-ings='[&quot;4 salmon fillets (6 oz each)&quot;, &quot;2 fennel bulbs, cut into wedges&quot;, &quot;1 red onion, cut into wedges&quot;, &quot;2 cups cooked farro&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 tsp fennel seeds, crushed&quot;, &quot;1 lemon&quot;, &quot;2 Tbsp chopped fresh dill&quot;, &quot;Salt and pepper to taste&quot;]'
+               aria-label="Select Salmon with Roasted Fennel, Red Onion, and Farro" style="margin-right:6px">Salmon with Roasted Fennel, Red Onion, and Farro
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-16" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 salmon fillets (6 oz each)</li><li>2 fennel bulbs, cut into wedges</li><li>1 red onion, cut into wedges</li><li>2 cups cooked farro</li><li>2 Tbsp olive oil</li><li>1 tsp fennel seeds, crushed</li><li>1 lemon</li><li>2 Tbsp chopped fresh dill</li><li>Salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat the oven to 425°F. Toss the fennel and onion with 1 Tbsp oil and salt and roast 15 minutes.</li><li>Rub the salmon with the remaining oil, fennel seeds, salt, and pepper.</li><li>Add the salmon to the pan and roast 12 minutes.</li><li>Toss the warm farro with lemon juice and dill.</li><li>Serve the salmon and vegetables over the farro.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-17" aria-expanded="false" aria-controls="panel-17">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Turkey and Black Bean Enchilada Skillet"
+               data-ings='[&quot;1 lb ground turkey&quot;, &quot;1 can (15 oz) black beans, rinsed&quot;, &quot;1 cup frozen corn&quot;, &quot;1 1/2 cups red enchilada sauce&quot;, &quot;4 corn tortillas, cut into strips&quot;, &quot;1 cup shredded Monterey Jack&quot;, &quot;1 tsp cumin&quot;, &quot;1/2 yellow onion, diced&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;1/4 cup chopped cilantro&quot;]'
+               aria-label="Select Turkey and Black Bean Enchilada Skillet" style="margin-right:6px">Turkey and Black Bean Enchilada Skillet
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-17" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb ground turkey</li><li>1 can (15 oz) black beans, rinsed</li><li>1 cup frozen corn</li><li>1 1/2 cups red enchilada sauce</li><li>4 corn tortillas, cut into strips</li><li>1 cup shredded Monterey Jack</li><li>1 tsp cumin</li><li>1/2 yellow onion, diced</li><li>1 Tbsp avocado oil</li><li>1/4 cup chopped cilantro</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Brown the turkey and onion in the avocado oil with the cumin, about 7 minutes.</li><li>Stir in the beans, corn, and enchilada sauce and simmer 5 minutes.</li><li>Fold in the tortilla strips.</li><li>Top with cheese, cover, and cook 3 minutes until melted.</li><li>Finish with cilantro.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-18" aria-expanded="false" aria-controls="panel-18">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Korean Beef Bowls with Kimchi and Brown Rice"
+               data-ings='[&quot;1 lb lean ground beef&quot;, &quot;3 Tbsp coconut aminos&quot;, &quot;1 Tbsp grated fresh ginger&quot;, &quot;3 cloves garlic, minced&quot;, &quot;1 tsp toasted sesame oil&quot;, &quot;2 cups cooked brown rice&quot;, &quot;1 cup kimchi&quot;, &quot;1 cucumber, thinly sliced&quot;, &quot;2 cups shredded red cabbage&quot;, &quot;2 green onions, sliced&quot;, &quot;1 tsp sesame seeds&quot;]'
+               aria-label="Select Korean Beef Bowls with Kimchi and Brown Rice" style="margin-right:6px">Korean Beef Bowls with Kimchi and Brown Rice
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-18" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb lean ground beef</li><li>3 Tbsp coconut aminos</li><li>1 Tbsp grated fresh ginger</li><li>3 cloves garlic, minced</li><li>1 tsp toasted sesame oil</li><li>2 cups cooked brown rice</li><li>1 cup kimchi</li><li>1 cucumber, thinly sliced</li><li>2 cups shredded red cabbage</li><li>2 green onions, sliced</li><li>1 tsp sesame seeds</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Brown the beef over medium-high heat, about 6 minutes.</li><li>Add the ginger and garlic for 1 minute, then the coconut aminos and sesame oil.</li><li>Simmer 2 minutes until glossy.</li><li>Build bowls with rice, beef, cabbage, cucumber, and kimchi.</li><li>Top with green onions and sesame seeds.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-19" aria-expanded="false" aria-controls="panel-19">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Black Lentil and Mushroom Ragu over Creamy Polenta"
+               data-ings='[&quot;1 cup black beluga lentils, rinsed&quot;, &quot;8 oz cremini mushrooms, finely chopped&quot;, &quot;1 yellow onion, diced&quot;, &quot;1 carrot, diced&quot;, &quot;3 cloves garlic, minced&quot;, &quot;1 can (14 oz) crushed tomatoes&quot;, &quot;2 cups vegetable broth&quot;, &quot;1 cup quick-cooking polenta&quot;, &quot;4 cups water&quot;, &quot;1/3 cup grated Parmesan&quot;, &quot;1 Tbsp olive oil&quot;]'
+               aria-label="Select Black Lentil and Mushroom Ragu over Creamy Polenta" style="margin-right:6px">Black Lentil and Mushroom Ragu over Creamy Polenta
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-19" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup black beluga lentils, rinsed</li><li>8 oz cremini mushrooms, finely chopped</li><li>1 yellow onion, diced</li><li>1 carrot, diced</li><li>3 cloves garlic, minced</li><li>1 can (14 oz) crushed tomatoes</li><li>2 cups vegetable broth</li><li>1 cup quick-cooking polenta</li><li>4 cups water</li><li>1/3 cup grated Parmesan</li><li>1 Tbsp olive oil</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Saute the onion, carrot, and mushrooms in the olive oil for 8 minutes.</li><li>Add the garlic for 1 minute, then the lentils, tomatoes, and broth.</li><li>Simmer 25 minutes until the lentils are tender.</li><li>Meanwhile bring the water to a boil, whisk in the polenta, and cook 5 minutes. Stir in the Parmesan.</li><li>Spoon the ragu over the polenta.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-20" aria-expanded="false" aria-controls="panel-20">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Ground Pork and Cabbage Stir-Fry with Apple and Ginger"
+               data-ings='[&quot;1 lb ground pork&quot;, &quot;1/2 head green cabbage, thinly sliced&quot;, &quot;1 apple, cut into matchsticks&quot;, &quot;1 Tbsp grated fresh ginger&quot;, &quot;2 cloves garlic, minced&quot;, &quot;3 Tbsp coconut aminos&quot;, &quot;1 Tbsp apple cider vinegar&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;2 green onions, sliced&quot;, &quot;2 cups cooked brown rice&quot;]'
+               aria-label="Select Ground Pork and Cabbage Stir-Fry with Apple and Ginger" style="margin-right:6px">Ground Pork and Cabbage Stir-Fry with Apple and Ginger
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-20" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb ground pork</li><li>1/2 head green cabbage, thinly sliced</li><li>1 apple, cut into matchsticks</li><li>1 Tbsp grated fresh ginger</li><li>2 cloves garlic, minced</li><li>3 Tbsp coconut aminos</li><li>1 Tbsp apple cider vinegar</li><li>1 Tbsp avocado oil</li><li>2 green onions, sliced</li><li>2 cups cooked brown rice</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Brown the pork in the avocado oil, about 6 minutes.</li><li>Add the ginger and garlic for 1 minute.</li><li>Add the cabbage and stir-fry 5 minutes until just tender.</li><li>Stir in the apple, coconut aminos, and vinegar and cook 1 minute.</li><li>Serve over brown rice with green onions.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-21" aria-expanded="false" aria-controls="panel-21">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Garlicky Shrimp and Artichoke Orzo with Spinach"
+               data-ings='[&quot;1 lb large shrimp, peeled and deveined&quot;, &quot;1 cup whole wheat orzo&quot;, &quot;1 jar (12 oz) marinated artichoke hearts, drained and quartered&quot;, &quot;4 cups baby spinach&quot;, &quot;4 cloves garlic, minced&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 lemon, zested and juiced&quot;, &quot;1/4 cup grated Parmesan&quot;, &quot;1/4 tsp red pepper flakes&quot;]'
+               aria-label="Select Garlicky Shrimp and Artichoke Orzo with Spinach" style="margin-right:6px">Garlicky Shrimp and Artichoke Orzo with Spinach
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-21" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb large shrimp, peeled and deveined</li><li>1 cup whole wheat orzo</li><li>1 jar (12 oz) marinated artichoke hearts, drained and quartered</li><li>4 cups baby spinach</li><li>4 cloves garlic, minced</li><li>2 Tbsp olive oil</li><li>1 lemon, zested and juiced</li><li>1/4 cup grated Parmesan</li><li>1/4 tsp red pepper flakes</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Cook the orzo in salted water according to the package and drain, saving 1/2 cup water.</li><li>Saute the shrimp in the olive oil with the garlic and pepper flakes, 3 minutes, until pink.</li><li>Add the artichokes and spinach and stir until the spinach wilts.</li><li>Toss in the orzo, lemon zest and juice, Parmesan, and a splash of pasta water.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-snacks" aria-expanded="false" aria-controls="panel-sec-snacks">
+    <span class="label">Snacks</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-snacks" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-22" aria-expanded="false" aria-controls="panel-22">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cherry Vanilla Kefir Smoothie"
+               data-ings='[&quot;1 cup plain kefir&quot;, &quot;1 cup frozen dark sweet cherries&quot;, &quot;1 Tbsp ground flaxseed&quot;, &quot;1/2 tsp vanilla extract&quot;]'
+               aria-label="Select Cherry Vanilla Kefir Smoothie" style="margin-right:6px">Cherry Vanilla Kefir Smoothie
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-22" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup plain kefir</li><li>1 cup frozen dark sweet cherries</li><li>1 Tbsp ground flaxseed</li><li>1/2 tsp vanilla extract</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Add everything to a blender.</li><li>Blend until smooth.</li><li>Drink right away.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-23" aria-expanded="false" aria-controls="panel-23">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Roasted Red Pepper White Bean Dip with Cucumber"
+               data-ings='[&quot;1 can (15 oz) cannellini beans, rinsed&quot;, &quot;1/2 cup jarred roasted red peppers&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 Tbsp lemon juice&quot;, &quot;1 clove garlic&quot;, &quot;1/2 tsp smoked paprika&quot;, &quot;1 English cucumber, sliced&quot;]'
+               aria-label="Select Roasted Red Pepper White Bean Dip with Cucumber" style="margin-right:6px">Roasted Red Pepper White Bean Dip with Cucumber
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-23" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 can (15 oz) cannellini beans, rinsed</li><li>1/2 cup jarred roasted red peppers</li><li>2 Tbsp olive oil</li><li>1 Tbsp lemon juice</li><li>1 clove garlic</li><li>1/2 tsp smoked paprika</li><li>1 English cucumber, sliced</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Blend the beans, peppers, olive oil, lemon juice, garlic, paprika, and a pinch of salt until smooth.</li><li>Taste and adjust the salt.</li><li>Serve with cucumber slices. Keeps 5 days refrigerated.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-24" aria-expanded="false" aria-controls="panel-24">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Sliced Pear with Pistachio Butter"
+               data-ings='[&quot;2 ripe pears, sliced&quot;, &quot;3 Tbsp pistachio butter&quot;, &quot;1 Tbsp chopped pistachios&quot;, &quot;Pinch of flaky salt&quot;]'
+               aria-label="Select Sliced Pear with Pistachio Butter" style="margin-right:6px">Sliced Pear with Pistachio Butter
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-24" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 ripe pears, sliced</li><li>3 Tbsp pistachio butter</li><li>1 Tbsp chopped pistachios</li><li>Pinch of flaky salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Arrange the pear slices on a plate.</li><li>Spoon or drizzle the pistachio butter over the top.</li><li>Sprinkle with chopped pistachios and flaky salt.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-25" aria-expanded="false" aria-controls="panel-25">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Olive Oil Popcorn with Nutritional Yeast"
+               data-ings='[&quot;1/3 cup popcorn kernels&quot;, &quot;2 Tbsp olive oil&quot;, &quot;2 Tbsp nutritional yeast&quot;, &quot;1/2 tsp sea salt&quot;]'
+               aria-label="Select Olive Oil Popcorn with Nutritional Yeast" style="margin-right:6px">Olive Oil Popcorn with Nutritional Yeast
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-25" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1/3 cup popcorn kernels</li><li>2 Tbsp olive oil</li><li>2 Tbsp nutritional yeast</li><li>1/2 tsp sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat 1 Tbsp oil and 3 kernels in a large pot over medium-high heat until they pop.</li><li>Add the rest of the kernels, cover, and shake often until popping slows.</li><li>Toss with the remaining oil, nutritional yeast, and salt.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-26" aria-expanded="false" aria-controls="panel-26">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Kiwi Flax Greek Yogurt Cup"
+               data-ings='[&quot;1 cup plain whole-milk Greek yogurt&quot;, &quot;2 kiwis, peeled and diced&quot;, &quot;1 Tbsp ground flaxseed&quot;, &quot;1 tsp raw honey&quot;]'
+               aria-label="Select Kiwi Flax Greek Yogurt Cup" style="margin-right:6px">Kiwi Flax Greek Yogurt Cup
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-26" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup plain whole-milk Greek yogurt</li><li>2 kiwis, peeled and diced</li><li>1 Tbsp ground flaxseed</li><li>1 tsp raw honey</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Spoon the yogurt into a bowl or jar.</li><li>Top with the kiwi and flax.</li><li>Drizzle with honey.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-27" aria-expanded="false" aria-controls="panel-27">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Fig and Walnut Energy Bites"
+               data-ings='[&quot;1 cup dried figs, stems removed&quot;, &quot;1 cup walnuts&quot;, &quot;1/2 cup rolled oats&quot;, &quot;2 Tbsp chia seeds&quot;, &quot;1/2 tsp cinnamon&quot;, &quot;Pinch of sea salt&quot;]'
+               aria-label="Select Fig and Walnut Energy Bites" style="margin-right:6px">Fig and Walnut Energy Bites
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-27" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup dried figs, stems removed</li><li>1 cup walnuts</li><li>1/2 cup rolled oats</li><li>2 Tbsp chia seeds</li><li>1/2 tsp cinnamon</li><li>Pinch of sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Pulse the walnuts and oats in a food processor until coarse.</li><li>Add the figs, chia, cinnamon, and salt and pulse until the mixture sticks together.</li><li>Roll into 14 balls.</li><li>Refrigerate in a container up to 1 week.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-28" aria-expanded="false" aria-controls="panel-28">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Dark Chocolate Dipped Dates with Almonds"
+               data-ings='[&quot;8 Medjool dates, pitted&quot;, &quot;8 whole almonds&quot;, &quot;2 oz 85% dark chocolate&quot;, &quot;Flaky sea salt&quot;]'
+               aria-label="Select Dark Chocolate Dipped Dates with Almonds" style="margin-right:6px">Dark Chocolate Dipped Dates with Almonds
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-28" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>8 Medjool dates, pitted</li><li>8 whole almonds</li><li>2 oz 85% dark chocolate</li><li>Flaky sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Tuck an almond into each date.</li><li>Melt the chocolate in short bursts in the microwave.</li><li>Dip each date halfway and set on parchment.</li><li>Sprinkle with salt and chill 15 minutes.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-shopping" aria-expanded="false" aria-controls="panel-shopping">
+    <span class="label">Weekly Shopping List</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-shopping" class="panel" hidden>
+    <div class="group"><h3>Selected Meals -- Shopping List</h3>
+      <div class="shopping-dynamic"><p class="sub">Select meals to build your grocery list.</p></div>
+    </div>
+    <hr style="border:none;border-top:1px solid rgba(0,0,0,.08);margin:12px 0;">
+  </div>
+</section>
+<script>
+// ---- Accordion --------------------------------------------------------------
+document.querySelectorAll('.acc').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    var panelId  = btn.getAttribute('aria-controls');
+    var panel    = document.getElementById(panelId);
+    btn.setAttribute('aria-expanded', String(!expanded));
+    if (panel) { panel.hidden = expanded; }
+  });
+});
+
+// ---- Helpers ----------------------------------------------------------------
+function escText(str) {
+  var d = document.createElement('div');
+  d.textContent = str;
+  return d.innerHTML;
+}
+
+// Build shopping list using DOM methods to avoid XSS from untrusted data
+function buildShoppingList(selectedItems) {
+  var container = document.querySelector('.shopping-dynamic');
+  if (!container) return;
+
+  // Clear existing content safely
+  while (container.firstChild) {
+    container.removeChild(container.firstChild);
+  }
+
+  if (selectedItems.length === 0) {
+    var p = document.createElement('p');
+    p.className = 'sub';
+    p.textContent = 'Select meals to build your grocery list.';
+    container.appendChild(p);
+    return;
+  }
+
+  selectedItems.forEach(function(item) {
+    var group = document.createElement('div');
+    group.className = 'group';
+
+    var heading = document.createElement('h3');
+    heading.textContent = item.name;
+    group.appendChild(heading);
+
+    var ul = document.createElement('ul');
+    item.ingredients.forEach(function(ing) {
+      var li = document.createElement('li');
+      li.textContent = ing;
+      ul.appendChild(li);
+    });
+    group.appendChild(ul);
+    container.appendChild(group);
+  });
+}
+
+// ---- Shopping list update ---------------------------------------------------
+function updateShoppingList() {
+  var checked = document.querySelectorAll('.meal-check:checked');
+  var selectedItems = [];
+  checked.forEach(function(cb) {
+    var name = cb.dataset.name || '';
+    var ings = [];
+    try {
+      var raw = cb.dataset.ings || '[]';
+      ings = JSON.parse(raw);
+    } catch(e) { ings = []; }
+    selectedItems.push({ name: name, ingredients: ings });
+  });
+  buildShoppingList(selectedItems);
+}
+
+document.querySelectorAll('.meal-check').forEach(function(cb) {
+  cb.addEventListener('change', updateShoppingList);
+});
+
+// ---- Reset ------------------------------------------------------------------
+document.getElementById('resetBtn').addEventListener('click', function() {
+  if (!confirm('Clear all selections?')) return;
+  document.querySelectorAll('.meal-check').forEach(function(cb) { cb.checked = false; });
+  updateShoppingList();
+});
+
+// ---- Download ---------------------------------------------------------------
+document.getElementById('dlBtn').addEventListener('click', function() {
+  var blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'meal-plan.html';
+  a.click();
+});
+</script>
+</div></body></html>
