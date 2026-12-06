@@ -1,0 +1,682 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Week of Dec 6, 2026 -- Weekly Meal Plan</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>  :root{--bg:#F1F0EC;--head:#6C7653;--acc:#C28511;--text:#1a1a1a;--card:#ffffff}  *{box-sizing:border-box}  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}  .wrap{max-width:980px;margin:0 auto;padding:12px 12px 56px}  .sticky{position:sticky;top:0;z-index:20;background:var(--head);box-shadow:0 2px 6px rgba(0,0,0,.12)}  .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;padding:8px 12px}  .title{margin:0;font-size:16px;color:#fff;font-weight:800}  .meta{font-size:12px;color:#fff;opacity:.9}  .btns{display:flex;gap:8px}  button{cursor:pointer}  .btn{background:var(--acc);color:#fff;border:none;border-radius:999px;padding:10px 14px;font-weight:700;min-height:44px}  .btn:focus-visible,.acc:focus-visible{outline:3px solid #fff;outline-offset:2px}  .pill{display:inline-block;background:rgba(194,133,17,.15);color:var(--acc);padding:4px 8px;border-radius:999px;font-size:12px;font-weight:800}  section.card{background:var(--card);border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.05);margin:12px 0;border-left:4px solid var(--acc)}  h2{margin:0} h3{margin:0}  .acc{background:none;border:none;display:flex;align-items:center;justify-content:space-between;width:100%;padding:14px;min-height:44px;font:inherit;color:inherit;-webkit-appearance:none;appearance:none;text-align:left}  .acc .label{color:var(--head);font-weight:900;display:flex;align-items:center}  .chev{transition:transform .2s ease;color:var(--head);font-weight:900}  .acc[aria-expanded="true"] .chev{transform:rotate(90deg)}  .panel{padding:0 14px 14px}  ul{margin:8px 0 0 18px} li{margin:4px 0}  .sub{margin:6px 0 8px;color:#333}  .group{margin-top:8px} .group h3{margin:10px 0 4px;font-size:14px;color:var(--head)}  a{color:var(--acc);text-decoration:none}  @media (max-width:420px){.wrap{max-width:100%;padding:12px}}</style></head>
+<body><div class='wrap'>
+<header class="sticky"><div class="bar">
+  <div><div class="title">Rooted Wellness Weekly Meals Plan -- Rachel Stephens Wellness</div>
+  <div class="meta">Week of Dec 6, 2026 &bull; Focus: Holiday Balance</div></div>
+  <div class="btns"><button id="resetBtn" class="btn">Reset</button>
+  <button id="dlBtn" class="btn">Download</button></div>
+</div></header>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-intro" aria-expanded="true" aria-controls="panel-intro">
+    <span class="label">Intro / Nutrition Focus</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-intro" class="panel">
+    <p class="sub">Week start (ISO): 2026-12-06</p>
+    <p class="sub"><strong>Focus:</strong> <span class="pill">Holiday Balance</span></p>
+    <p>This week's meals are built around Holiday Balance. Each plate is designed to be whole-food, home-cook-friendly, and easy to prepare in 40 minutes or less.</p>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-breakfasts" aria-expanded="false" aria-controls="panel-sec-breakfasts">
+    <span class="label">Breakfasts</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-breakfasts" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-1" aria-expanded="false" aria-controls="panel-1">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Gingerbread Protein Overnight Oats"
+               data-ings='[&quot;1/2 cup rolled oats&quot;, &quot;1/2 cup unsweetened almond milk&quot;, &quot;1/3 cup plain Greek yogurt&quot;, &quot;1 scoop vanilla protein powder&quot;, &quot;1 tsp blackstrap molasses&quot;, &quot;1/2 tsp ground ginger&quot;, &quot;1/2 tsp cinnamon&quot;, &quot;pinch ground cloves&quot;, &quot;1 Tbsp chopped pecans&quot;]'
+               aria-label="Select Gingerbread Protein Overnight Oats" style="margin-right:6px">Gingerbread Protein Overnight Oats
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-1" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1/2 cup rolled oats</li><li>1/2 cup unsweetened almond milk</li><li>1/3 cup plain Greek yogurt</li><li>1 scoop vanilla protein powder</li><li>1 tsp blackstrap molasses</li><li>1/2 tsp ground ginger</li><li>1/2 tsp cinnamon</li><li>pinch ground cloves</li><li>1 Tbsp chopped pecans</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Whisk milk, yogurt, protein powder, molasses, and spices in a jar.</li><li>Stir in oats until fully coated.</li><li>Cover and refrigerate overnight.</li><li>Top with pecans before serving.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-2" aria-expanded="false" aria-controls="panel-2">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Red and Green Egg Muffins with Spinach and Roasted Peppers"
+               data-ings='[&quot;8 large eggs&quot;, &quot;1 cup baby spinach, chopped&quot;, &quot;1/2 cup jarred roasted red peppers, diced&quot;, &quot;1/4 cup crumbled feta&quot;, &quot;1/4 cup diced red onion&quot;, &quot;1/2 tsp garlic powder&quot;, &quot;1/2 tsp sea salt&quot;, &quot;1/4 tsp black pepper&quot;, &quot;olive oil spray&quot;]'
+               aria-label="Select Red and Green Egg Muffins with Spinach and Roasted Peppers" style="margin-right:6px">Red and Green Egg Muffins with Spinach and Roasted Peppers
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-2" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>8 large eggs</li><li>1 cup baby spinach, chopped</li><li>1/2 cup jarred roasted red peppers, diced</li><li>1/4 cup crumbled feta</li><li>1/4 cup diced red onion</li><li>1/2 tsp garlic powder</li><li>1/2 tsp sea salt</li><li>1/4 tsp black pepper</li><li>olive oil spray</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 375F and grease a 12-cup muffin tin.</li><li>Divide spinach, peppers, onion, and feta among the cups.</li><li>Whisk eggs with garlic powder, salt, and pepper; pour over vegetables.</li><li>Bake 18 to 20 minutes until set.</li><li>Cool 5 minutes, then store extras for the week.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-3" aria-expanded="false" aria-controls="panel-3">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Smoked Salmon Scramble with Dill and Capers"
+               data-ings='[&quot;4 large eggs&quot;, &quot;3 oz smoked salmon, torn&quot;, &quot;1 Tbsp butter&quot;, &quot;1 Tbsp fresh dill, chopped&quot;, &quot;1 tsp capers, drained&quot;, &quot;2 Tbsp chives, sliced&quot;, &quot;1 slice sourdough, toasted&quot;, &quot;black pepper to taste&quot;]'
+               aria-label="Select Smoked Salmon Scramble with Dill and Capers" style="margin-right:6px">Smoked Salmon Scramble with Dill and Capers
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-3" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 large eggs</li><li>3 oz smoked salmon, torn</li><li>1 Tbsp butter</li><li>1 Tbsp fresh dill, chopped</li><li>1 tsp capers, drained</li><li>2 Tbsp chives, sliced</li><li>1 slice sourdough, toasted</li><li>black pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Whisk eggs with pepper.</li><li>Melt butter in a nonstick skillet over medium-low heat.</li><li>Add eggs and stir slowly until softly set.</li><li>Fold in salmon, dill, and capers off the heat.</li><li>Serve over toast and top with chives.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-4" aria-expanded="false" aria-controls="panel-4">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Sweet Potato Hash with Chicken Sausage and Rosemary"
+               data-ings='[&quot;1 large sweet potato, diced small&quot;, &quot;2 chicken apple sausages, sliced&quot;, &quot;1/2 yellow onion, diced&quot;, &quot;1 cup chopped kale&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;1 tsp fresh rosemary, minced&quot;, &quot;1/2 tsp smoked paprika&quot;, &quot;2 large eggs&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Sweet Potato Hash with Chicken Sausage and Rosemary" style="margin-right:6px">Sweet Potato Hash with Chicken Sausage and Rosemary
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-4" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 large sweet potato, diced small</li><li>2 chicken apple sausages, sliced</li><li>1/2 yellow onion, diced</li><li>1 cup chopped kale</li><li>1 Tbsp avocado oil</li><li>1 tsp fresh rosemary, minced</li><li>1/2 tsp smoked paprika</li><li>2 large eggs</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oil in a large skillet over medium heat; add sweet potato and cook covered 8 minutes.</li><li>Add onion, sausage, rosemary, and paprika; cook 6 minutes until browned.</li><li>Stir in kale until wilted.</li><li>Make two wells, crack in eggs, cover, and cook 4 minutes until whites set.</li><li>Season and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-5" aria-expanded="false" aria-controls="panel-5">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Eggnog Chia Pudding with Nutmeg"
+               data-ings='[&quot;3 Tbsp chia seeds&quot;, &quot;3/4 cup unsweetened almond milk&quot;, &quot;1/4 cup canned light coconut milk&quot;, &quot;1 tsp maple syrup&quot;, &quot;1/2 tsp vanilla extract&quot;, &quot;1/4 tsp ground nutmeg&quot;, &quot;1/4 tsp cinnamon&quot;, &quot;1/4 cup pomegranate arils&quot;]'
+               aria-label="Select Eggnog Chia Pudding with Nutmeg" style="margin-right:6px">Eggnog Chia Pudding with Nutmeg
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-5" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>3 Tbsp chia seeds</li><li>3/4 cup unsweetened almond milk</li><li>1/4 cup canned light coconut milk</li><li>1 tsp maple syrup</li><li>1/2 tsp vanilla extract</li><li>1/4 tsp ground nutmeg</li><li>1/4 tsp cinnamon</li><li>1/4 cup pomegranate arils</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Whisk milks, maple, vanilla, nutmeg, and cinnamon in a jar.</li><li>Stir in chia seeds, wait 5 minutes, and stir again.</li><li>Refrigerate at least 4 hours or overnight.</li><li>Top with pomegranate arils and a pinch of nutmeg.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-6" aria-expanded="false" aria-controls="panel-6">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Peppermint Mocha Protein Smoothie"
+               data-ings='[&quot;1 cup unsweetened almond milk&quot;, &quot;1/2 cup cold brew coffee&quot;, &quot;1 scoop chocolate protein powder&quot;, &quot;1 Tbsp raw cacao powder&quot;, &quot;1/2 frozen banana&quot;, &quot;1 cup ice&quot;, &quot;1/8 tsp peppermint extract&quot;, &quot;1 handful baby spinach&quot;]'
+               aria-label="Select Peppermint Mocha Protein Smoothie" style="margin-right:6px">Peppermint Mocha Protein Smoothie
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-6" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup unsweetened almond milk</li><li>1/2 cup cold brew coffee</li><li>1 scoop chocolate protein powder</li><li>1 Tbsp raw cacao powder</li><li>1/2 frozen banana</li><li>1 cup ice</li><li>1/8 tsp peppermint extract</li><li>1 handful baby spinach</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Add all ingredients to a blender.</li><li>Blend until smooth and frothy.</li><li>Taste and add a drop more peppermint if desired.</li><li>Pour and serve right away.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-7" aria-expanded="false" aria-controls="panel-7">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cranberry Pecan Baked Oatmeal Cups"
+               data-ings='[&quot;2 cups rolled oats&quot;, &quot;2 large eggs&quot;, &quot;1 cup unsweetened almond milk&quot;, &quot;1/2 cup unsweetened applesauce&quot;, &quot;2 Tbsp maple syrup&quot;, &quot;1 tsp cinnamon&quot;, &quot;1 tsp baking powder&quot;, &quot;1/2 cup fresh cranberries, halved&quot;, &quot;1/3 cup chopped pecans&quot;, &quot;1/4 tsp sea salt&quot;]'
+               aria-label="Select Cranberry Pecan Baked Oatmeal Cups" style="margin-right:6px">Cranberry Pecan Baked Oatmeal Cups
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-7" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups rolled oats</li><li>2 large eggs</li><li>1 cup unsweetened almond milk</li><li>1/2 cup unsweetened applesauce</li><li>2 Tbsp maple syrup</li><li>1 tsp cinnamon</li><li>1 tsp baking powder</li><li>1/2 cup fresh cranberries, halved</li><li>1/3 cup chopped pecans</li><li>1/4 tsp sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 350F and line a 12-cup muffin tin.</li><li>Whisk eggs, milk, applesauce, maple, cinnamon, baking powder, and salt.</li><li>Stir in oats, cranberries, and pecans.</li><li>Divide into cups and bake 22 to 25 minutes.</li><li>Cool and refrigerate extras up to 5 days.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-lunches" aria-expanded="false" aria-controls="panel-sec-lunches">
+    <span class="label">Lunches</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-lunches" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-8" aria-expanded="false" aria-controls="panel-8">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Turkey and Wild Rice Soup with Thyme"
+               data-ings='[&quot;2 cups cooked turkey or rotisserie chicken, shredded&quot;, &quot;1 cup cooked wild rice blend&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 yellow onion, diced&quot;, &quot;2 carrots, diced&quot;, &quot;2 celery stalks, diced&quot;, &quot;2 cloves garlic, minced&quot;, &quot;6 cups low-sodium chicken broth&quot;, &quot;1 tsp dried thyme&quot;, &quot;2 cups baby spinach&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Turkey and Wild Rice Soup with Thyme" style="margin-right:6px">Turkey and Wild Rice Soup with Thyme
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-8" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups cooked turkey or rotisserie chicken, shredded</li><li>1 cup cooked wild rice blend</li><li>1 Tbsp olive oil</li><li>1 yellow onion, diced</li><li>2 carrots, diced</li><li>2 celery stalks, diced</li><li>2 cloves garlic, minced</li><li>6 cups low-sodium chicken broth</li><li>1 tsp dried thyme</li><li>2 cups baby spinach</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oil in a pot; cook onion, carrot, and celery 6 minutes.</li><li>Add garlic and thyme; cook 1 minute.</li><li>Add broth and simmer 15 minutes.</li><li>Stir in turkey, rice, and spinach; heat through 3 minutes.</li><li>Season and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-9" aria-expanded="false" aria-controls="panel-9">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Roasted Beet and Citrus Salad with Goat Cheese and Pistachios"
+               data-ings='[&quot;1 package (8 oz) precooked beets, sliced&quot;, &quot;2 oranges, peeled and sliced into rounds&quot;, &quot;4 cups arugula&quot;, &quot;2 oz goat cheese, crumbled&quot;, &quot;2 Tbsp shelled pistachios, chopped&quot;, &quot;4 oz cooked chicken breast, sliced&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 Tbsp white wine vinegar&quot;, &quot;1 tsp Dijon mustard&quot;, &quot;1 tsp honey&quot;]'
+               aria-label="Select Roasted Beet and Citrus Salad with Goat Cheese and Pistachios" style="margin-right:6px">Roasted Beet and Citrus Salad with Goat Cheese and Pistachios
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-9" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 package (8 oz) precooked beets, sliced</li><li>2 oranges, peeled and sliced into rounds</li><li>4 cups arugula</li><li>2 oz goat cheese, crumbled</li><li>2 Tbsp shelled pistachios, chopped</li><li>4 oz cooked chicken breast, sliced</li><li>2 Tbsp olive oil</li><li>1 Tbsp white wine vinegar</li><li>1 tsp Dijon mustard</li><li>1 tsp honey</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Whisk olive oil, vinegar, Dijon, and honey.</li><li>Arrange arugula on plates.</li><li>Top with beets, orange rounds, and chicken.</li><li>Sprinkle goat cheese and pistachios.</li><li>Drizzle with dressing.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-10" aria-expanded="false" aria-controls="panel-10">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Winter Harvest Chicken Salad with Pomegranate and Pecans"
+               data-ings='[&quot;2 cups shredded rotisserie chicken&quot;, &quot;4 cups chopped kale, stems removed&quot;, &quot;1 Honeycrisp apple, diced&quot;, &quot;1/3 cup pomegranate arils&quot;, &quot;1/4 cup toasted pecans&quot;, &quot;1/4 cup shaved Parmesan&quot;, &quot;3 Tbsp olive oil&quot;, &quot;1 Tbsp apple cider vinegar&quot;, &quot;1 tsp maple syrup&quot;, &quot;salt to taste&quot;]'
+               aria-label="Select Winter Harvest Chicken Salad with Pomegranate and Pecans" style="margin-right:6px">Winter Harvest Chicken Salad with Pomegranate and Pecans
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-10" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups shredded rotisserie chicken</li><li>4 cups chopped kale, stems removed</li><li>1 Honeycrisp apple, diced</li><li>1/3 cup pomegranate arils</li><li>1/4 cup toasted pecans</li><li>1/4 cup shaved Parmesan</li><li>3 Tbsp olive oil</li><li>1 Tbsp apple cider vinegar</li><li>1 tsp maple syrup</li><li>salt to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Massage kale with 1 Tbsp oil and a pinch of salt for 1 minute.</li><li>Whisk remaining oil, vinegar, and maple.</li><li>Toss kale with chicken, apple, and dressing.</li><li>Top with pomegranate, pecans, and Parmesan.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-11" aria-expanded="false" aria-controls="panel-11">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Smoky Ham and White Bean Soup with Kale"
+               data-ings='[&quot;8 oz nitrate-free ham, diced&quot;, &quot;2 cans (15 oz) cannellini beans, rinsed&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 yellow onion, diced&quot;, &quot;2 carrots, diced&quot;, &quot;3 cloves garlic, minced&quot;, &quot;5 cups low-sodium chicken broth&quot;, &quot;1 tsp smoked paprika&quot;, &quot;1 bay leaf&quot;, &quot;3 cups chopped kale&quot;]'
+               aria-label="Select Smoky Ham and White Bean Soup with Kale" style="margin-right:6px">Smoky Ham and White Bean Soup with Kale
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-11" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>8 oz nitrate-free ham, diced</li><li>2 cans (15 oz) cannellini beans, rinsed</li><li>1 Tbsp olive oil</li><li>1 yellow onion, diced</li><li>2 carrots, diced</li><li>3 cloves garlic, minced</li><li>5 cups low-sodium chicken broth</li><li>1 tsp smoked paprika</li><li>1 bay leaf</li><li>3 cups chopped kale</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oil in a pot; brown ham 3 minutes.</li><li>Add onion and carrot; cook 5 minutes.</li><li>Add garlic and paprika; cook 1 minute.</li><li>Add beans, broth, and bay leaf; simmer 15 minutes, mashing some beans to thicken.</li><li>Stir in kale for 3 minutes, remove bay leaf, and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-12" aria-expanded="false" aria-controls="panel-12">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Turkey, Brie, and Apple Sandwich on Sourdough with Arugula"
+               data-ings='[&quot;2 slices sourdough bread&quot;, &quot;3 oz sliced roasted turkey breast&quot;, &quot;1 oz brie, sliced&quot;, &quot;1/2 green apple, thinly sliced&quot;, &quot;1 handful arugula&quot;, &quot;1 tsp Dijon mustard&quot;, &quot;1 tsp whole berry cranberry sauce&quot;, &quot;1 tsp butter&quot;]'
+               aria-label="Select Turkey, Brie, and Apple Sandwich on Sourdough with Arugula" style="margin-right:6px">Turkey, Brie, and Apple Sandwich on Sourdough with Arugula
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-12" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 slices sourdough bread</li><li>3 oz sliced roasted turkey breast</li><li>1 oz brie, sliced</li><li>1/2 green apple, thinly sliced</li><li>1 handful arugula</li><li>1 tsp Dijon mustard</li><li>1 tsp whole berry cranberry sauce</li><li>1 tsp butter</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Spread Dijon on one slice and cranberry sauce on the other.</li><li>Layer turkey, brie, apple, and arugula.</li><li>Butter the outside and toast in a skillet 3 minutes per side over medium heat.</li><li>Slice and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-13" aria-expanded="false" aria-controls="panel-13">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Butternut Squash and Sage Quinoa Bowls with Chickpeas"
+               data-ings='[&quot;3 cups peeled butternut squash, cubed&quot;, &quot;1 can (15 oz) chickpeas, rinsed&quot;, &quot;1 cup quinoa&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 Tbsp fresh sage, chopped&quot;, &quot;1/2 tsp cinnamon&quot;, &quot;2 cups baby spinach&quot;, &quot;2 Tbsp tahini&quot;, &quot;1 Tbsp lemon juice&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Butternut Squash and Sage Quinoa Bowls with Chickpeas" style="margin-right:6px">Butternut Squash and Sage Quinoa Bowls with Chickpeas
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-13" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>3 cups peeled butternut squash, cubed</li><li>1 can (15 oz) chickpeas, rinsed</li><li>1 cup quinoa</li><li>2 Tbsp olive oil</li><li>1 Tbsp fresh sage, chopped</li><li>1/2 tsp cinnamon</li><li>2 cups baby spinach</li><li>2 Tbsp tahini</li><li>1 Tbsp lemon juice</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 425F; toss squash and chickpeas with oil, sage, cinnamon, salt, and pepper.</li><li>Roast 25 minutes, flipping halfway.</li><li>Cook quinoa per package while squash roasts.</li><li>Whisk tahini, lemon, and water to drizzle.</li><li>Build bowls with spinach, quinoa, and roasted squash; drizzle and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-14" aria-expanded="false" aria-controls="panel-14">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Shrimp Cocktail Salad with Avocado and Citrus"
+               data-ings='[&quot;12 oz cooked peeled shrimp&quot;, &quot;1 avocado, diced&quot;, &quot;1 grapefruit, segmented&quot;, &quot;4 cups butter lettuce&quot;, &quot;1/4 cup diced red onion&quot;, &quot;2 Tbsp fresh cilantro&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 Tbsp lime juice&quot;, &quot;1 tsp prepared horseradish&quot;, &quot;1 Tbsp no-sugar ketchup&quot;]'
+               aria-label="Select Shrimp Cocktail Salad with Avocado and Citrus" style="margin-right:6px">Shrimp Cocktail Salad with Avocado and Citrus
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-14" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>12 oz cooked peeled shrimp</li><li>1 avocado, diced</li><li>1 grapefruit, segmented</li><li>4 cups butter lettuce</li><li>1/4 cup diced red onion</li><li>2 Tbsp fresh cilantro</li><li>2 Tbsp olive oil</li><li>1 Tbsp lime juice</li><li>1 tsp prepared horseradish</li><li>1 Tbsp no-sugar ketchup</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Whisk olive oil, lime, horseradish, and ketchup into a light cocktail dressing.</li><li>Toss shrimp with half the dressing.</li><li>Arrange lettuce, avocado, grapefruit, and onion on plates.</li><li>Top with shrimp, cilantro, and remaining dressing.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-dinners" aria-expanded="false" aria-controls="panel-sec-dinners">
+    <span class="label">Dinners</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-dinners" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-15" aria-expanded="false" aria-controls="panel-15">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Herb-Crusted Pork Tenderloin with Roasted Apples and Brussels Sprouts"
+               data-ings='[&quot;1 1/4 lb pork tenderloin&quot;, &quot;1 lb Brussels sprouts, halved&quot;, &quot;2 apples, cut into wedges&quot;, &quot;1 red onion, cut into wedges&quot;, &quot;3 Tbsp olive oil&quot;, &quot;1 Tbsp Dijon mustard&quot;, &quot;1 Tbsp fresh rosemary, minced&quot;, &quot;1 Tbsp fresh thyme leaves&quot;, &quot;2 cloves garlic, minced&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Herb-Crusted Pork Tenderloin with Roasted Apples and Brussels Sprouts" style="margin-right:6px">Herb-Crusted Pork Tenderloin with Roasted Apples and Brussels Sprouts
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-15" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/4 lb pork tenderloin</li><li>1 lb Brussels sprouts, halved</li><li>2 apples, cut into wedges</li><li>1 red onion, cut into wedges</li><li>3 Tbsp olive oil</li><li>1 Tbsp Dijon mustard</li><li>1 Tbsp fresh rosemary, minced</li><li>1 Tbsp fresh thyme leaves</li><li>2 cloves garlic, minced</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 425F.</li><li>Toss Brussels sprouts, apples, and onion with 2 Tbsp oil, salt, and pepper on a sheet pan.</li><li>Rub pork with Dijon, then press on herbs, garlic, salt, pepper, and remaining oil.</li><li>Nestle pork in the center and roast 22 to 25 minutes to 145F.</li><li>Rest 5 minutes, slice, and serve with the vegetables.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-16" aria-expanded="false" aria-controls="panel-16">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cranberry Balsamic Chicken Thighs with Roasted Sweet Potatoes"
+               data-ings='[&quot;6 boneless skinless chicken thighs&quot;, &quot;2 sweet potatoes, cubed&quot;, &quot;1 cup fresh cranberries&quot;, &quot;3 Tbsp balsamic vinegar&quot;, &quot;1 Tbsp maple syrup&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1 shallot, sliced&quot;, &quot;1 tsp fresh thyme&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Cranberry Balsamic Chicken Thighs with Roasted Sweet Potatoes" style="margin-right:6px">Cranberry Balsamic Chicken Thighs with Roasted Sweet Potatoes
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-16" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>6 boneless skinless chicken thighs</li><li>2 sweet potatoes, cubed</li><li>1 cup fresh cranberries</li><li>3 Tbsp balsamic vinegar</li><li>1 Tbsp maple syrup</li><li>2 Tbsp olive oil</li><li>1 shallot, sliced</li><li>1 tsp fresh thyme</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 425F; toss sweet potatoes with 1 Tbsp oil, salt, and pepper and roast 25 minutes.</li><li>Season chicken and sear in remaining oil in an oven-safe skillet 4 minutes per side.</li><li>Add shallot, cranberries, balsamic, maple, and thyme to the skillet.</li><li>Transfer skillet to the oven for 12 minutes until chicken reaches 165F and cranberries burst.</li><li>Spoon sauce over chicken and serve with sweet potatoes.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-17" aria-expanded="false" aria-controls="panel-17">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Steak Medallions with Rosemary Mushrooms and Parsnip Mash"
+               data-ings='[&quot;1 lb beef tenderloin or sirloin, cut into 4 medallions&quot;, &quot;8 oz cremini mushrooms, sliced&quot;, &quot;1 1/2 lb parsnips, peeled and chopped&quot;, &quot;2 Tbsp butter, divided&quot;, &quot;1/4 cup unsweetened almond milk&quot;, &quot;1 Tbsp avocado oil&quot;, &quot;2 cloves garlic, minced&quot;, &quot;1 tsp fresh rosemary, minced&quot;, &quot;1/4 cup beef broth&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Steak Medallions with Rosemary Mushrooms and Parsnip Mash" style="margin-right:6px">Steak Medallions with Rosemary Mushrooms and Parsnip Mash
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-17" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb beef tenderloin or sirloin, cut into 4 medallions</li><li>8 oz cremini mushrooms, sliced</li><li>1 1/2 lb parsnips, peeled and chopped</li><li>2 Tbsp butter, divided</li><li>1/4 cup unsweetened almond milk</li><li>1 Tbsp avocado oil</li><li>2 cloves garlic, minced</li><li>1 tsp fresh rosemary, minced</li><li>1/4 cup beef broth</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Boil parsnips 15 minutes until tender; drain and mash with 1 Tbsp butter, milk, and salt.</li><li>Season steaks and sear in oil over high heat 3 to 4 minutes per side; rest on a plate.</li><li>Lower heat, add remaining butter, mushrooms, garlic, and rosemary; cook 5 minutes.</li><li>Add broth and scrape the pan 1 minute.</li><li>Serve steak over parsnip mash with mushrooms spooned on top.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-18" aria-expanded="false" aria-controls="panel-18">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Maple Orange Glazed Salmon with Green Beans and Toasted Almonds"
+               data-ings='[&quot;4 salmon fillets (5 oz each)&quot;, &quot;1 lb green beans, trimmed&quot;, &quot;2 Tbsp maple syrup&quot;, &quot;2 Tbsp fresh orange juice&quot;, &quot;1 tsp orange zest&quot;, &quot;1 Tbsp coconut aminos&quot;, &quot;1 tsp grated ginger&quot;, &quot;2 Tbsp olive oil&quot;, &quot;1/4 cup sliced almonds&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Maple Orange Glazed Salmon with Green Beans and Toasted Almonds" style="margin-right:6px">Maple Orange Glazed Salmon with Green Beans and Toasted Almonds
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-18" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>4 salmon fillets (5 oz each)</li><li>1 lb green beans, trimmed</li><li>2 Tbsp maple syrup</li><li>2 Tbsp fresh orange juice</li><li>1 tsp orange zest</li><li>1 Tbsp coconut aminos</li><li>1 tsp grated ginger</li><li>2 Tbsp olive oil</li><li>1/4 cup sliced almonds</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 400F; toss green beans with oil, salt, and pepper on a sheet pan.</li><li>Whisk maple, orange juice, zest, coconut aminos, and ginger.</li><li>Place salmon on the pan, brush with glaze, and roast 12 to 14 minutes.</li><li>Toast almonds in a dry skillet 3 minutes.</li><li>Sprinkle almonds over green beans and serve with salmon.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-19" aria-expanded="false" aria-controls="panel-19">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cranberry Glazed Turkey Meatballs with Wild Rice"
+               data-ings='[&quot;1 lb ground turkey&quot;, &quot;1 large egg&quot;, &quot;1/3 cup almond flour&quot;, &quot;2 Tbsp fresh parsley, chopped&quot;, &quot;1 tsp dried sage&quot;, &quot;1/2 tsp garlic powder&quot;, &quot;1 cup whole berry cranberry sauce&quot;, &quot;1 Tbsp Dijon mustard&quot;, &quot;1 Tbsp coconut aminos&quot;, &quot;2 cups cooked wild rice&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Cranberry Glazed Turkey Meatballs with Wild Rice" style="margin-right:6px">Cranberry Glazed Turkey Meatballs with Wild Rice
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-19" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 lb ground turkey</li><li>1 large egg</li><li>1/3 cup almond flour</li><li>2 Tbsp fresh parsley, chopped</li><li>1 tsp dried sage</li><li>1/2 tsp garlic powder</li><li>1 cup whole berry cranberry sauce</li><li>1 Tbsp Dijon mustard</li><li>1 Tbsp coconut aminos</li><li>2 cups cooked wild rice</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 400F and line a sheet pan.</li><li>Mix turkey, egg, almond flour, parsley, sage, garlic, salt, and pepper; roll into 1 1/2 inch balls.</li><li>Bake 15 minutes.</li><li>Warm cranberry sauce, Dijon, and coconut aminos in a large skillet; add meatballs and toss 3 minutes.</li><li>Serve over wild rice.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-20" aria-expanded="false" aria-controls="panel-20">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Stuffed Acorn Squash with Ground Turkey, Apple, and Sage"
+               data-ings='[&quot;2 acorn squash, halved and seeded&quot;, &quot;1 lb ground turkey&quot;, &quot;1 apple, diced&quot;, &quot;1/2 yellow onion, diced&quot;, &quot;2 celery stalks, diced&quot;, &quot;1 Tbsp fresh sage, chopped&quot;, &quot;1/4 cup dried cranberries, unsweetened&quot;, &quot;1/4 cup chopped walnuts&quot;, &quot;1 Tbsp olive oil&quot;, &quot;salt and pepper to taste&quot;]'
+               aria-label="Select Stuffed Acorn Squash with Ground Turkey, Apple, and Sage" style="margin-right:6px">Stuffed Acorn Squash with Ground Turkey, Apple, and Sage
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-20" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 acorn squash, halved and seeded</li><li>1 lb ground turkey</li><li>1 apple, diced</li><li>1/2 yellow onion, diced</li><li>2 celery stalks, diced</li><li>1 Tbsp fresh sage, chopped</li><li>1/4 cup dried cranberries, unsweetened</li><li>1/4 cup chopped walnuts</li><li>1 Tbsp olive oil</li><li>salt and pepper to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 425F; microwave squash cut side down in a covered dish 8 minutes.</li><li>Brush squash with oil, season, and roast cut side up 15 minutes.</li><li>Meanwhile brown turkey with onion and celery 8 minutes.</li><li>Add apple, sage, cranberries, and walnuts; cook 3 minutes and season.</li><li>Fill squash with the turkey mixture and roast 5 more minutes.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-21" aria-expanded="false" aria-controls="panel-21">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Lemon Garlic Shrimp and Scallop Linguine with Parsley"
+               data-ings='[&quot;8 oz whole wheat or chickpea linguine&quot;, &quot;8 oz large shrimp, peeled&quot;, &quot;8 oz sea scallops, patted dry&quot;, &quot;2 Tbsp olive oil&quot;, &quot;2 Tbsp butter&quot;, &quot;4 cloves garlic, sliced&quot;, &quot;1/4 tsp red pepper flakes&quot;, &quot;1 lemon, zested and juiced&quot;, &quot;1/4 cup fresh parsley, chopped&quot;, &quot;2 cups baby spinach&quot;, &quot;salt to taste&quot;]'
+               aria-label="Select Lemon Garlic Shrimp and Scallop Linguine with Parsley" style="margin-right:6px">Lemon Garlic Shrimp and Scallop Linguine with Parsley
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-21" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>8 oz whole wheat or chickpea linguine</li><li>8 oz large shrimp, peeled</li><li>8 oz sea scallops, patted dry</li><li>2 Tbsp olive oil</li><li>2 Tbsp butter</li><li>4 cloves garlic, sliced</li><li>1/4 tsp red pepper flakes</li><li>1 lemon, zested and juiced</li><li>1/4 cup fresh parsley, chopped</li><li>2 cups baby spinach</li><li>salt to taste</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Cook linguine per package; reserve 1/2 cup pasta water.</li><li>Sear scallops in 1 Tbsp oil over high heat 2 minutes per side; set aside.</li><li>Add remaining oil and shrimp; cook 2 minutes per side and set aside.</li><li>Melt butter with garlic and pepper flakes 1 minute; add lemon juice, zest, spinach, and pasta water.</li><li>Toss in linguine, shrimp, scallops, and parsley; season and serve.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-sec-snacks" aria-expanded="false" aria-controls="panel-sec-snacks">
+    <span class="label">Snacks</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-sec-snacks" class="panel" hidden>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-22" aria-expanded="false" aria-controls="panel-22">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Rosemary Maple Spiced Mixed Nuts"
+               data-ings='[&quot;2 cups raw mixed nuts&quot;, &quot;1 Tbsp maple syrup&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 Tbsp fresh rosemary, minced&quot;, &quot;1/4 tsp cayenne&quot;, &quot;1/2 tsp flaky sea salt&quot;]'
+               aria-label="Select Rosemary Maple Spiced Mixed Nuts" style="margin-right:6px">Rosemary Maple Spiced Mixed Nuts
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-22" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>2 cups raw mixed nuts</li><li>1 Tbsp maple syrup</li><li>1 Tbsp olive oil</li><li>1 Tbsp fresh rosemary, minced</li><li>1/4 tsp cayenne</li><li>1/2 tsp flaky sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Heat oven to 325F and line a sheet pan.</li><li>Toss nuts with maple, oil, rosemary, and cayenne.</li><li>Bake 12 to 15 minutes, stirring once.</li><li>Sprinkle with salt and cool to crisp.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-23" aria-expanded="false" aria-controls="panel-23">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Pomegranate Yogurt Dip with Apple Slices"
+               data-ings='[&quot;1 cup plain Greek yogurt&quot;, &quot;1 tsp honey&quot;, &quot;1/2 tsp cinnamon&quot;, &quot;1/4 tsp vanilla extract&quot;, &quot;1/4 cup pomegranate arils&quot;, &quot;2 apples, sliced&quot;]'
+               aria-label="Select Pomegranate Yogurt Dip with Apple Slices" style="margin-right:6px">Pomegranate Yogurt Dip with Apple Slices
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-23" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup plain Greek yogurt</li><li>1 tsp honey</li><li>1/2 tsp cinnamon</li><li>1/4 tsp vanilla extract</li><li>1/4 cup pomegranate arils</li><li>2 apples, sliced</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Stir yogurt, honey, cinnamon, and vanilla together.</li><li>Top with pomegranate arils.</li><li>Serve with apple slices for dipping.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-24" aria-expanded="false" aria-controls="panel-24">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Gingerbread Energy Bites"
+               data-ings='[&quot;1 cup rolled oats&quot;, &quot;1/2 cup almond butter&quot;, &quot;2 Tbsp blackstrap molasses&quot;, &quot;1 Tbsp maple syrup&quot;, &quot;2 Tbsp ground flax&quot;, &quot;1 tsp ground ginger&quot;, &quot;1 tsp cinnamon&quot;, &quot;1/4 tsp ground cloves&quot;, &quot;pinch sea salt&quot;]'
+               aria-label="Select Gingerbread Energy Bites" style="margin-right:6px">Gingerbread Energy Bites
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-24" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 cup rolled oats</li><li>1/2 cup almond butter</li><li>2 Tbsp blackstrap molasses</li><li>1 Tbsp maple syrup</li><li>2 Tbsp ground flax</li><li>1 tsp ground ginger</li><li>1 tsp cinnamon</li><li>1/4 tsp ground cloves</li><li>pinch sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Stir all ingredients together in a bowl.</li><li>Chill 10 minutes if sticky.</li><li>Roll into 14 bites.</li><li>Refrigerate up to 1 week.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-25" aria-expanded="false" aria-controls="panel-25">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Caprese Wreath Skewers"
+               data-ings='[&quot;1 pint cherry tomatoes&quot;, &quot;8 oz fresh mozzarella pearls&quot;, &quot;1 bunch fresh basil&quot;, &quot;1 Tbsp olive oil&quot;, &quot;1 Tbsp balsamic glaze&quot;, &quot;flaky salt and pepper&quot;]'
+               aria-label="Select Caprese Wreath Skewers" style="margin-right:6px">Caprese Wreath Skewers
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-25" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 pint cherry tomatoes</li><li>8 oz fresh mozzarella pearls</li><li>1 bunch fresh basil</li><li>1 Tbsp olive oil</li><li>1 Tbsp balsamic glaze</li><li>flaky salt and pepper</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Thread a tomato, basil leaf, and mozzarella pearl onto small skewers.</li><li>Arrange in a circle on a platter to form a wreath.</li><li>Drizzle with olive oil and balsamic glaze.</li><li>Finish with salt and pepper.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-26" aria-expanded="false" aria-controls="panel-26">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Dark Chocolate Peppermint Bark with Pumpkin Seeds"
+               data-ings='[&quot;6 oz dark chocolate (70% or higher), chopped&quot;, &quot;1 tsp coconut oil&quot;, &quot;1/4 tsp peppermint extract&quot;, &quot;2 Tbsp roasted pumpkin seeds&quot;, &quot;1 Tbsp dried unsweetened cranberries&quot;, &quot;pinch flaky sea salt&quot;]'
+               aria-label="Select Dark Chocolate Peppermint Bark with Pumpkin Seeds" style="margin-right:6px">Dark Chocolate Peppermint Bark with Pumpkin Seeds
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-26" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>6 oz dark chocolate (70% or higher), chopped</li><li>1 tsp coconut oil</li><li>1/4 tsp peppermint extract</li><li>2 Tbsp roasted pumpkin seeds</li><li>1 Tbsp dried unsweetened cranberries</li><li>pinch flaky sea salt</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Melt chocolate and coconut oil in 30-second microwave bursts, stirring between.</li><li>Stir in peppermint extract.</li><li>Spread thin on a parchment-lined tray.</li><li>Sprinkle pumpkin seeds, cranberries, and salt.</li><li>Freeze 15 minutes, then break into pieces.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-27" aria-expanded="false" aria-controls="panel-27">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Cranberry Brie Bites on Seed Crackers"
+               data-ings='[&quot;12 seed crackers&quot;, &quot;3 oz brie, cut into 12 small pieces&quot;, &quot;3 Tbsp whole berry cranberry sauce&quot;, &quot;1 Tbsp chopped pecans&quot;, &quot;fresh thyme leaves&quot;]'
+               aria-label="Select Cranberry Brie Bites on Seed Crackers" style="margin-right:6px">Cranberry Brie Bites on Seed Crackers
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-27" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>12 seed crackers</li><li>3 oz brie, cut into 12 small pieces</li><li>3 Tbsp whole berry cranberry sauce</li><li>1 Tbsp chopped pecans</li><li>fresh thyme leaves</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Lay crackers on a plate.</li><li>Top each with a piece of brie.</li><li>Add a small spoonful of cranberry sauce.</li><li>Sprinkle pecans and thyme and serve.</li></ul>
+  </div>
+</article>
+<article class="card-item">
+  <h3>
+    <button type="button" class="acc" id="acc-28" aria-expanded="false" aria-controls="panel-28">
+      <span class="label">
+        <input type="checkbox" class="meal-check"
+               data-name="Mulled Spice Hot Cocoa with Collagen"
+               data-ings='[&quot;1 1/2 cups unsweetened almond milk&quot;, &quot;1 Tbsp raw cacao powder&quot;, &quot;1 scoop unflavored collagen peptides&quot;, &quot;1 tsp maple syrup&quot;, &quot;1/4 tsp cinnamon&quot;, &quot;pinch nutmeg&quot;, &quot;1 strip orange peel&quot;]'
+               aria-label="Select Mulled Spice Hot Cocoa with Collagen" style="margin-right:6px">Mulled Spice Hot Cocoa with Collagen
+      </span>
+      <span class="chev">&#9658;</span>
+    </button>
+  </h3>
+  <div id="panel-28" class="panel" hidden>
+    <div class="sub">Ingredients</div>
+    <ul><li>1 1/2 cups unsweetened almond milk</li><li>1 Tbsp raw cacao powder</li><li>1 scoop unflavored collagen peptides</li><li>1 tsp maple syrup</li><li>1/4 tsp cinnamon</li><li>pinch nutmeg</li><li>1 strip orange peel</li></ul>
+    <div class="sub">Prep Notes / Recipe</div>
+    <ul><li>Warm milk with orange peel in a small pot over medium heat.</li><li>Whisk in cacao, cinnamon, nutmeg, and maple.</li><li>Remove orange peel and whisk in collagen until dissolved.</li><li>Pour into a mug and serve warm.</li></ul>
+  </div>
+</article>
+  </div>
+</section>
+<section class="card"><h2>
+  <button type="button" class="acc" id="acc-shopping" aria-expanded="false" aria-controls="panel-shopping">
+    <span class="label">Weekly Shopping List</span><span class="chev">&#9658;</span>
+  </button></h2>
+  <div id="panel-shopping" class="panel" hidden>
+    <div class="group"><h3>Selected Meals -- Shopping List</h3>
+      <div class="shopping-dynamic"><p class="sub">Select meals to build your grocery list.</p></div>
+    </div>
+    <hr style="border:none;border-top:1px solid rgba(0,0,0,.08);margin:12px 0;">
+  </div>
+</section>
+<script>
+// ---- Accordion --------------------------------------------------------------
+document.querySelectorAll('.acc').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    var panelId  = btn.getAttribute('aria-controls');
+    var panel    = document.getElementById(panelId);
+    btn.setAttribute('aria-expanded', String(!expanded));
+    if (panel) { panel.hidden = expanded; }
+  });
+});
+
+// ---- Helpers ----------------------------------------------------------------
+function escText(str) {
+  var d = document.createElement('div');
+  d.textContent = str;
+  return d.innerHTML;
+}
+
+// Build shopping list using DOM methods to avoid XSS from untrusted data
+function buildShoppingList(selectedItems) {
+  var container = document.querySelector('.shopping-dynamic');
+  if (!container) return;
+
+  // Clear existing content safely
+  while (container.firstChild) {
+    container.removeChild(container.firstChild);
+  }
+
+  if (selectedItems.length === 0) {
+    var p = document.createElement('p');
+    p.className = 'sub';
+    p.textContent = 'Select meals to build your grocery list.';
+    container.appendChild(p);
+    return;
+  }
+
+  selectedItems.forEach(function(item) {
+    var group = document.createElement('div');
+    group.className = 'group';
+
+    var heading = document.createElement('h3');
+    heading.textContent = item.name;
+    group.appendChild(heading);
+
+    var ul = document.createElement('ul');
+    item.ingredients.forEach(function(ing) {
+      var li = document.createElement('li');
+      li.textContent = ing;
+      ul.appendChild(li);
+    });
+    group.appendChild(ul);
+    container.appendChild(group);
+  });
+}
+
+// ---- Shopping list update ---------------------------------------------------
+function updateShoppingList() {
+  var checked = document.querySelectorAll('.meal-check:checked');
+  var selectedItems = [];
+  checked.forEach(function(cb) {
+    var name = cb.dataset.name || '';
+    var ings = [];
+    try {
+      var raw = cb.dataset.ings || '[]';
+      ings = JSON.parse(raw);
+    } catch(e) { ings = []; }
+    selectedItems.push({ name: name, ingredients: ings });
+  });
+  buildShoppingList(selectedItems);
+}
+
+document.querySelectorAll('.meal-check').forEach(function(cb) {
+  cb.addEventListener('change', updateShoppingList);
+});
+
+// ---- Reset ------------------------------------------------------------------
+document.getElementById('resetBtn').addEventListener('click', function() {
+  if (!confirm('Clear all selections?')) return;
+  document.querySelectorAll('.meal-check').forEach(function(cb) { cb.checked = false; });
+  updateShoppingList();
+});
+
+// ---- Download ---------------------------------------------------------------
+document.getElementById('dlBtn').addEventListener('click', function() {
+  var blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'meal-plan.html';
+  a.click();
+});
+</script>
+</div></body></html>
