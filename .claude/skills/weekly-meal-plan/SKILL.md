@@ -47,7 +47,7 @@ It validates counts, steps, dashes, and repeats, then writes the HTML. Fix the J
 2. `git pull --no-rebase --no-edit origin main` (the account rswweeklyplans sometimes uploads files through the web UI).
 3. Commit only the new HTML and the theme log: `Add meal plan for week of <Mon D, YYYY> (<Theme>)`.
 4. `git push origin main`. GitHub Pages publishes in about a minute.
-5. Poll the live URL with curl (every 15 s, up to 3 minutes) until it returns 200 and the `<title>` is `Week of <pretty date> -- Weekly Meal Plan`.
+5. Poll the live URL with curl (every 15 s, up to 3 minutes) until it returns 200 and the `<title>` is `Week of <pretty date> -- Weekly Meal Plan`. If curl cannot connect at all (status `000` or `CONNECT tunnel failed`), the cloud sandbox is blocking github.io: do not retry, report "live check skipped, network blocked", and treat a successful push as done.
 
 If the push is rejected, do not force push. Push to a branch named `meal-plan-YYYY-MM-DD` instead and report it.
 
