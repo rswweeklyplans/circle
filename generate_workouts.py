@@ -32,7 +32,7 @@ import os
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 WEEKS = 6
-DELOAD_WEEK = WEEKS + 1
+DELOAD_WEEK = WEEKS + 1  # None = no deload week; main() then writes weeks 1..WEEKS
 DELOAD_SETS = 2
 
 # ---------------------------------------------------------------------------
@@ -774,7 +774,7 @@ def main():
     for program in (BUILD_RESTORE,):
         folder = os.path.join(ROOT, program["folder"])
         os.makedirs(folder, exist_ok=True)
-        for week in range(1, DELOAD_WEEK + 1):
+        for week in range(1, (DELOAD_WEEK or WEEKS) + 1):
             html = build_page(program, week)
             path = os.path.join(folder, f"{program['filebase']}_week{week}.html")
             with open(path, "w") as f:
