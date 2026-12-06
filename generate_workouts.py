@@ -2,81 +2,56 @@
 """
 Generate RSW self-contained workout HTML files.
 
-Current block: Build & Restore, a 6-week hypertrophy phase plus a week 7 deload.
-  - Build & Restore (3x/week Lower / Upper / Full Body, plus 4 guided
-    body-care days) -> build_restore_week{N}.html (root)
+Current block: Hold Strong, a 4-week holiday maintenance block (no deload week).
+  - Hold Strong (2x/week Full Body A / Full Body B, plus 5 guided
+    body-care days) -> hold_strong_week{N}.html (root)
 
-Program content comes from docs/build-restore-program.md (approved by Rachel).
+Program content comes from docs/hold-strong-program.md (approved by Rachel 2026-12-06).
 
-Rep scheme: big lifts 8-12, accessories 10-12, isolation 12-15. Straight sets.
-Rest: about 90 sec on the big lifts, 60 sec on everything else. Overload rule:
-once all sets reach the top of the rep range with good form, add 2.5-10 lb.
+Goal: keep what was built in Build & Restore through the holidays. Same weights,
+same rep ranges, about half the volume, every set stopped with 2 reps left.
 
 No access codes this block: every page opens directly from its link
 ("locked": False). The page has a week strip day selector, exercise cards
 w/ gym/home toggle, Weight/Reps/RPE trackers, set checkboxes, notes,
-progression cue, pattern label, a "Rachel Challenge Set" callout on one
-signature lift per lifting day, guided body-care cards on the other 4 days,
-and the daily walk section. No mini session: the body-care days replace it.
+the weekly cue, pattern label, guided body-care cards on the other 5 days,
+and the daily walk section. No mini session and no Rachel Challenge Sets.
 
-Week 7 is a deload that closes the block: same exercises and rep ranges,
-2 sets each, 10-20% lighter, 4+ reps in reserve, no challenge sets.
-
-Previous cycles (Strength Sculpt / Power Split, 8 weeks plus deload, and
-Glute Sculpt / Sculpt Split, 6 weeks) are preserved in git history of this
-file; their generated HTML stays untouched in the repo.
+Previous cycles (Build & Restore, 6 weeks plus deload; Strength Sculpt /
+Power Split; Glute Sculpt / Sculpt Split) are preserved in git history of
+this file; their generated HTML stays untouched in the repo.
 """
 
 import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
-WEEKS = 6
-DELOAD_WEEK = WEEKS + 1  # None = no deload week; main() then writes weeks 1..WEEKS
+WEEKS = 4
+DELOAD_WEEK = None  # None = no deload week; main() then writes weeks 1..WEEKS
 DELOAD_SETS = 2
 
 # ---------------------------------------------------------------------------
-# Progression tiers (6-week hypertrophy build)
-#   Weeks 1-2: find working weights, form over load, 2-3 reps in reserve
-#   Weeks 3-4: add load or reps vs previous weeks, 1-2 reps in reserve
-#   Weeks 5-6: push intensity, last set a grind (0-1 reps in reserve)
+# Weekly copy (4-week maintenance block: the same effort cue every week)
 # ---------------------------------------------------------------------------
 GOALS = {
-    1: ("Goal of Week 1: Find Your Weights",
-        "New block, new rep ranges. Pick weights you can control for every rep and leave 2-3 reps in reserve. Focus on form over load."),
-    2: ("Goal of Week 2: Lock It In",
-        "Repeat the same lifts and confirm your working weights. Still 2-3 reps in reserve. Do all four body-care days this week."),
-    3: ("Goal of Week 3: Start Adding",
-        "Add load or reps compared with weeks 1 and 2. When every set reaches the top of the rep range with good form, add 2.5-10 lb."),
-    4: ("Goal of Week 4: Keep Building",
-        "Keep the progress going with small jumps in load or one more rep per set. Leave 1-2 reps in reserve."),
-    5: ("Goal of Week 5: Push the Intensity",
-        "The last set of each exercise should be a grind. Push close to failure while keeping every rep clean."),
-    6: ("Goal of Week 6: Finish Strong",
-        "Final building week. Take your last sets close to failure, log your numbers, and aim for your best weights of the block."),
-    7: ("Goal of Deload Week: Recover and Absorb",
-        "Same exercises, less work. Do 2 sets of everything at about 10-20% less than your Week 6 weights, and finish every set with 4 or more reps in reserve."),
+    1: ("Goal of Week 1: Hold Your Ground",
+        "Two full-body sessions this week. Use the weights you finished Build &amp; Restore with and stop each set with 2 reps left. Showing up twice is the whole goal."),
+    2: ("Goal of Week 2: Keep the Rhythm",
+        "Same two sessions, same weights. If the week gets busy, protect your lifting days first and fit the body-care days around them."),
+    3: ("Goal of Week 3: Hold Strong Through Christmas",
+        "Two sessions is still the target. If one slips, do it the next day. A shorter workout beats a skipped one."),
+    4: ("Goal of Week 4: Finish the Year Strong",
+        "Get your two sessions in, log your weights, and walk into January ready for the new block on January 4."),
 }
 
 INTROS = {
-    1: "Welcome to Build &amp; Restore. You lift three days a week to build muscle, and on the other four days you care for your body with mobility, stretching, walking and breathwork. This week, find your working weights and try every body-care day once.",
-    2: "Week 2 is about rhythm. Repeat the lifts, confirm your weights, and treat your body-care days as part of the program, not extras. They are half of this block.",
-    3: "Progression starts in Week 3. Add a little load or a rep or two to the lifts that felt solid. Your body-care days are what make that extra work possible.",
-    4: "Week 4 keeps the momentum going. Small jumps and clean reps. Notice how your hips and shoulders feel compared with Week 1.",
-    5: "Week 5 turns up the intensity. Make the last set of each exercise a real effort. Harder training needs better recovery, so protect your body-care days this week.",
-    6: "This is the final building week. Six weeks of work comes together here. Push your last sets, write down your numbers, and be proud of them.",
-    7: "You just finished six strong weeks. This week you pull back on purpose so your body can absorb the work. Every set should feel smooth and easy. Your body-care days stay exactly the same, and this is the week they matter most.",
+    1: "Welcome to Hold Strong. You built real strength in the last block, and for the next four weeks the job is to keep it: two full-body sessions a week with weights you already know, and body care on the other five days. Simple on purpose, so it fits around the holidays.",
+    2: "Week 2 is about rhythm. Same two sessions, same weights, and a walk every day. Holding on to muscle takes far less work than building it, so every session you finish counts.",
+    3: "Christmas week. Travel, family and full calendars are normal this week. Two sessions is still the goal. Away from a gym? Switch to Home and use what you have.",
+    4: "The last week of the year and the last week of Hold Strong. Get your two sessions in and write down your weights. They are your starting point for the new block on January 4.",
 }
 
-CUE_SUFFIX = {
-    1: "Week 1: focus on form over load. Find a weight that leaves 2-3 reps in reserve.",
-    2: "Week 2: same weights or a touch heavier. Keep 2-3 reps in reserve.",
-    3: "Week 3: add load or reps vs previous weeks. All sets at the top of the range with good form? Add 2.5-10 lb.",
-    4: "Week 4: add load or reps again. Small jumps, and stay inside the rep range.",
-    5: "Week 5: last set should be a grind. Push close to failure with clean form.",
-    6: "Week 6: last set should be a grind. Push close to failure and log everything.",
-    7: "Deload week: about 10-20% lighter than Week 6. Stop every set with 4 or more reps in reserve.",
-}
+CUE_SUFFIX = {w: f"Week {w}: Use your Build &amp; Restore weights. Stop with 2 reps left." for w in range(1, WEEKS + 1)}
 
 # No access codes this block. A locked program adds {"prefix": [code per week]}.
 ACCESS_CODES = {}
@@ -84,14 +59,14 @@ ACCESS_CODES = {}
 DAY_NOTE = ("Warm up for 5-7 minutes first: easy walk or bike, then one light set of your first two exercises. "
             "Rest about 90 seconds on the big lifts and 60 seconds on everything else.")
 
-PHASE_NOTE = ("This phase: big lifts 8-12 reps, accessories 10-12, isolation 12-15. "
-              "When all sets reach the top of the rep range with good form, add 2.5-10 lb. "
-              "<strong>Training at home?</strong> Lower every rep for 3 slow seconds and add reps (up to 15-20) "
-              "so lighter dumbbells still take you close to your limit.")
+PHASE_NOTE = ("This block: hold what you built. Use the weights you finished Build &amp; Restore with, "
+              "keep the same rep ranges, and stop every set with 2 reps left. No need to add weight this month. "
+              "<strong>Training at home?</strong> Lower every rep for 3 slow seconds and add a few reps "
+              "so lighter dumbbells still feel like real work.")
 
-WALK_NOTE = ("Walk every day in this block. On lifting days, 10-20 easy minutes is enough. "
+WALK_NOTE = ("Walk every day in this block, even on busy holiday days. On lifting days, 10-20 easy minutes is enough. "
              "On body-care days, follow that day's walk target. Aim for 7,000-10,000 steps a day. "
-             "Walking supports recovery, steadies your mood and helps you sleep.")
+             "A short walk after a big holiday meal is a great habit.")
 
 # ---------------------------------------------------------------------------
 # Deload week overrides (week 7 only). Weeks 1-6 never read these.
@@ -154,65 +129,48 @@ REST_SECTION = """    <section class="workout" data-day="{day}">
 # "name", "h1", "meta" and the care strings go into the HTML raw: write &amp; for &.
 # ---------------------------------------------------------------------------
 
-BUILD_RESTORE = {
-    "name": "Build &amp; Restore",
-    "h1": "RSW: Build &amp; Restore",
-    "meta": "Build &amp; Restore: 6-Week Hypertrophy and Body Care (3x/week)",
-    "prefix": "build_restore",
+HOLD_STRONG = {
+    "name": "Hold Strong",
+    "h1": "RSW: Hold Strong",
+    "meta": "Hold Strong: 4-Week Holiday Maintenance (2x/week)",
+    "prefix": "hold_strong",
     "folder": ".",
-    "filebase": "build_restore",
+    "filebase": "hold_strong",
     "supersets": False,
     "locked": False,
     "mini_session": False,
     "week_strip": [
-        (1, "Lower"),
+        (1, "Full"),
         (2, "Hips"),
-        (3, "Upper"),
-        (4, "Open"),
-        (5, "Full"),
+        (3, "Walk"),
+        (4, "Full"),
+        (5, "Open"),
         (6, "Walk"),
         (7, "Rest"),
     ],
-    "challenges": {
-        1: ("hip-thrust", CHALLENGE_HIP_THRUST),
-        3: ("lateral-raise", CHALLENGE_RAISE),
-        5: ("single-leg-hip-thrust", CHALLENGE_SINGLE_LEG),
-    },
     "days": {
-        1: ("Day 1: Lower Body", [
-            ("hip-thrust", "Barbell Hip Thrust", "Dumbbell Hip Thrust (dumbbell across hips, upper back on bench or couch)", 4, "8-12 reps", "10", "e.g., 115 lb", "Drive through the heels, full lockout, 1-second squeeze at the top of every rep.", "glute", ""),
-            ("leg-press", "Leg Press", "Goblet Squat (heels raised on a plate or book)", 4, "10-12 reps", "12", "e.g., 180 lb", "Feet shoulder width, lower slow for 3 seconds, drive through the whole foot. Stop just short of locking the knees.", "squat", ""),
-            ("rdl", "Romanian Deadlift", "Dumbbell Romanian Deadlift", 4, "8-12 reps", "10", "e.g., 95 lb", "Push the hips back, soft knees, feel a deep hamstring stretch. Keep the back flat the whole way.", "hinge", ""),
-            ("leg-curl", "Seated Leg Curl", "Slider Hamstring Curl (heels on towels or sliders, hips lifted)", 3, "12-15 reps", "12", "e.g., 60 lb", "Curl all the way in, then take 3 seconds to return. Hips stay still.", "hinge", ""),
-            ("leg-extension", "Leg Extension", "Banded Leg Extension (seated, band anchored behind the chair)", 3, "12-15 reps", "12", "e.g., 60 lb", "Squeeze the quads for a full second at the top. Lower slowly, no swinging.", "squat", ""),
-            ("hip-abduction", "Hip Abduction Machine", "Banded Seated Abduction (band above the knees)", 3, "15-20 reps", "15", "e.g., 90 lb", "Lean slightly forward, press the knees out, pause, and control the return.", "glute", ""),
-            ("cable-crunch", "Cable Crunch", "Reverse Crunch (lying on mat)", 3, "12-15 reps", "12", "e.g., 50 lb", "Round the spine and bring ribs toward hips. Move from the abs, not the arms.", "core", ""),
+        1: ("Day 1: Full Body A", [
+            ("hip-thrust", "Barbell Hip Thrust", "Dumbbell Hip Thrust (dumbbell across hips, upper back on bench or couch)", 3, "8-12 reps", "10", "e.g., 115 lb", "Drive through the heels, full lockout, 1-second squeeze at the top of every rep.", "glute", ""),
+            ("leg-press", "Leg Press", "Goblet Squat (heels raised on a plate or book)", 3, "10-12 reps", "12", "e.g., 180 lb", "Feet shoulder width, lower slow for 3 seconds, drive through the whole foot. Stop just short of locking the knees.", "squat", ""),
+            ("lat-pulldown", "Lat Pulldown", "Dumbbell Pullover (lying on bench or floor)", 3, "8-12 reps", "10", "e.g., 80 lb", "Full stretch at the top, pull to the collarbone, squeeze the lats.", "pull", ""),
+            ("shoulder-press", "Seated Dumbbell Shoulder Press", "Standing Dumbbell Overhead Press", 2, "8-12 reps", "10", "e.g., 20 lb", "Brace your core, keep ribs down, press overhead and lower with control.", "push", ""),
+            ("leg-curl", "Seated Leg Curl", "Slider Hamstring Curl (heels on towels or sliders, hips lifted)", 2, "12-15 reps", "12", "e.g., 60 lb", "Curl all the way in, then take 3 seconds to return. Hips stay still.", "hinge", ""),
+            ("cable-crunch", "Cable Crunch", "Reverse Crunch (lying on mat)", 2, "12-15 reps", "12", "e.g., 50 lb", "Round the spine and bring ribs toward hips. Move from the abs, not the arms.", "core", ""),
         ]),
-        3: ("Day 3: Upper Body", [
-            ("lat-pulldown", "Lat Pulldown", "Dumbbell Pullover (lying on bench or floor)", 4, "8-12 reps", "10", "e.g., 80 lb", "Full stretch at the top, pull to the collarbone, squeeze the lats.", "pull", ""),
-            ("shoulder-press", "Seated Dumbbell Shoulder Press", "Standing Dumbbell Overhead Press", 4, "8-12 reps", "10", "e.g., 20 lb", "Brace your core, keep ribs down, press overhead and lower with control.", "push", ""),
+        4: ("Day 4: Full Body B", [
+            ("rdl", "Romanian Deadlift", "Dumbbell Romanian Deadlift", 3, "8-12 reps", "10", "e.g., 95 lb", "Push the hips back, soft knees, feel a deep hamstring stretch. Keep the back flat the whole way.", "hinge", ""),
+            ("split-squat", "Bulgarian Split Squat", "Bulgarian Split Squat (rear foot on bench or couch)", 2, "10 reps each leg", "10", "e.g., 20 lb", "Slight forward lean, lower straight down, drive through the front heel.", "squat, glute", ""),
             ("seated-cable-row", "Seated Cable Row", "One-Arm Dumbbell Row", 3, "10-12 reps", "10", "e.g., 70 lb", "Tall chest, pull to the belly, squeeze the shoulder blades, control the return.", "pull", ""),
-            ("incline-db-press", "Incline Dumbbell Press", "Dumbbell Floor Press", 3, "10-12 reps", "10", "e.g., 25 lb", "Elbows about 45 degrees from the body. Lower for 3 seconds, press strong.", "push", ""),
-            ("lateral-raise", "Cable Lateral Raise", "Leaning Dumbbell Lateral Raise (hold a pole or doorframe)", 4, "12-15 reps", "12", "e.g., 10 lb", "Elbows soft, lead with the elbow, shoulders down away from the ears.", "push", ""),
-            ("face-pull", "Cable Face Pull", "Bent-Over Dumbbell Reverse Fly", 3, "12-15 reps", "12", "e.g., 30 lb", "Pull toward the eyes, elbows high, squeeze the back of the shoulders.", "pull", ""),
-            ("biceps-curl", "Dumbbell Biceps Curl", "Dumbbell Biceps Curl", 2, "12-15 reps", "12", "e.g., 15 lb", "Elbows pinned to your sides. Lower slowly, no swinging.", "pull", ""),
-            ("triceps-pressdown", "Cable Triceps Pressdown", "Overhead Dumbbell Triceps Extension", 2, "12-15 reps", "12", "e.g., 30 lb", "Elbows stay still. Press to full lockout, then control the return.", "push", ""),
-        ]),
-        5: ("Day 5: Full Body", [
-            ("split-squat", "Bulgarian Split Squat", "Bulgarian Split Squat (rear foot on bench or couch)", 3, "10 reps each leg", "10", "e.g., 20 lb", "Slight forward lean, lower straight down, drive through the front heel.", "squat, glute", ""),
-            ("back-extension", "45-Degree Back Extension", "Dumbbell Good Morning (dumbbell hugged to chest)", 3, "12-15 reps", "12", "e.g., bodyweight", "Hinge at the hips, not the low back. Squeeze the glutes to come up and stop when the body is in a straight line.", "hinge", ""),
-            ("chest-supported-row", "Chest-Supported Row", "Bent-Over Dumbbell Row (both arms)", 3, "10-12 reps", "10", "e.g., 35 lb", "Chest stays on the pad. Pull with the back, not the arms.", "pull", ""),
-            ("push-ups", "Push-Ups", "Push-Ups (hands on a bench or counter to make them easier)", 3, "8-15 reps", "10", "e.g., bodyweight", "Full range on every rep. Stop 1-2 reps before your form breaks.", "push", ""),
-            ("single-leg-hip-thrust", "Single-Leg Hip Thrust", "Single-Leg Hip Thrust (shoulders on bench or couch)", 3, "10-12 reps each leg", "10", "e.g., bodyweight", "Keep the hips level, full lockout, 1-second squeeze at the top.", "glute", ""),
-            ("db-lateral-raise", "Dumbbell Lateral Raise", "Dumbbell Lateral Raise", 3, "12-15 reps", "12", "e.g., 8 lb", "Strict and slow. Raise to shoulder height and control the way down.", "push", ""),
-            ("pallof-press", "Pallof Press", "Banded Pallof Press (band anchored at chest height)", 3, "10 reps each side", "10", "e.g., 20 lb", "Press out slowly, pause, and resist the twist on the way back.", "core", ""),
+            ("incline-db-press", "Incline Dumbbell Press", "Dumbbell Floor Press", 2, "10-12 reps", "10", "e.g., 25 lb", "Elbows about 45 degrees from the body. Lower for 3 seconds, press strong.", "push", ""),
+            ("lateral-raise", "Cable Lateral Raise", "Leaning Dumbbell Lateral Raise (hold a pole or doorframe)", 2, "12-15 reps", "12", "e.g., 10 lb", "Elbows soft, lead with the elbow, shoulders down away from the ears.", "push", ""),
+            ("pallof-press", "Pallof Press", "Banded Pallof Press (band anchored at chest height)", 2, "10 reps each side", "10", "e.g., 20 lb", "Press out slowly, pause, and resist the twist on the way back.", "core", ""),
         ]),
     },
     "care_days": {
         2: {
             "focus": "Hips and Low Back Mobility",
             "duration": "about 12 minutes",
-            "intro": "Yesterday you trained your lower body. Today you help it recover by moving it gently.",
+            "intro": "Yesterday you trained your whole body. Today you help your hips and low back recover by moving them gently.",
             "moves": [
                 ("Cat-Cow", "10 slow reps"),
                 ("90/90 Hip Switches", "8 each side"),
@@ -224,10 +182,25 @@ BUILD_RESTORE = {
             "walk": "20-30 minutes at an easy pace.",
             "breath": "3 minutes of slow nose breathing. In for 4, out for 6.",
         },
-        4: {
+        3: {
+            "focus": "Long Walk and Full-Body Stretch",
+            "duration": "walk plus about 10 minutes",
+            "intro": "The walk is the main event today. Get outside if you can, and stretch when you get back.",
+            "moves": [
+                ("Standing Forward Fold (soft knees)", "60 seconds"),
+                ("Half-Kneeling Hip Flexor Stretch", "60 seconds each side"),
+                ("Calf Stretch against a wall", "45 seconds each side"),
+                ("Figure-Four or Pigeon Stretch", "60 seconds each side"),
+                ("Lying Spinal Twist", "60 seconds each side"),
+                ("Overhead Side Reach", "30 seconds each side"),
+            ],
+            "walk": "45-60 minutes at a pace where you can still hold a conversation.",
+            "breath": "Breathe only through your nose for the last 5 minutes of the walk.",
+        },
+        5: {
             "focus": "Shoulders and Upper Back Opening",
             "duration": "about 10 minutes",
-            "intro": "Your upper body did the work yesterday. Today is about opening the chest and letting the shoulders drop.",
+            "intro": "Yesterday's session worked your back, chest and shoulders. Today is about opening the chest and letting the shoulders drop.",
             "moves": [
                 ("Thread the Needle", "8 each side"),
                 ("Wall Angels", "10 slow reps"),
@@ -771,7 +744,7 @@ def build_page(program, week):
 
 
 def main():
-    for program in (BUILD_RESTORE,):
+    for program in (HOLD_STRONG,):
         folder = os.path.join(ROOT, program["folder"])
         os.makedirs(folder, exist_ok=True)
         for week in range(1, (DELOAD_WEEK or WEEKS) + 1):

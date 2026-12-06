@@ -117,3 +117,15 @@ No access codes for this block. Each page opens directly from its link, with no 
 | Week 5 | build_restore_week5.html | none | https://rswweeklyplans.github.io/circle/build_restore_week5.html |
 | Week 6 | build_restore_week6.html | none | https://rswweeklyplans.github.io/circle/build_restore_week6.html |
 | Week 7 (deload) | build_restore_week7.html | none | https://rswweeklyplans.github.io/circle/build_restore_week7.html |
+
+## Hold Strong (2x/week, 4-week holiday maintenance, Dec 7, 2026 to Jan 3, 2027): root folder (circle repo)
+Files: hold_strong_week1.html through hold_strong_week4.html
+URL base: https://rswweeklyplans.github.io/circle/
+No access codes: each page opens directly from its link.
+
+| Week | File | Code | URL |
+|------|------|------|-----|
+| Week 1 | hold_strong_week1.html | none | https://rswweeklyplans.github.io/circle/hold_strong_week1.html |
+| Week 2 | hold_strong_week2.html | none | https://rswweeklyplans.github.io/circle/hold_strong_week2.html |
+| Week 3 | hold_strong_week3.html | none | https://rswweeklyplans.github.io/circle/hold_strong_week3.html |
+| Week 4 | hold_strong_week4.html | none | https://rswweeklyplans.github.io/circle/hold_strong_week4.html |
