@@ -28,3 +28,4 @@ Next cycle theme = the one after the last **cycle** row below.
 | 2026-11-15 | Gut Health & Fiber | cycle |
 | 2026-12-06 | Holiday Balance | special |
 | 2026-12-13 | Anti-Inflammatory | cycle |
+| 2026-12-20 | Holiday Nourish | special |
